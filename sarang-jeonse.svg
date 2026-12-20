@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="675" fill="#FFF7F4"/>
+  <!-- Soft decorative circles -->
+  <circle cx="90" cy="80" r="140" fill="#FDE2E4" opacity="0.55"/>
+  <circle cx="1120" cy="600" r="170" fill="#FAD2E1" opacity="0.45"/>
+  <circle cx="1080" cy="95" r="70" fill="#FFE5D9" opacity="0.6"/>
+
+  <!-- Outer diary frame -->
+  <rect x="34" y="30" width="1132" height="615" rx="28" fill="#FFFFFF" fill-opacity="0.72" stroke="#F2BAC9" stroke-width="3" stroke-dasharray="10 7"/>
+
+  <!-- Header -->
+  <rect x="370" y="54" width="460" height="44" rx="22" fill="#F9DCE3"/>
+  <text x="600" y="83" text-anchor="middle" font-size="22" font-weight="700" fill="#8C4356">사랑이의 주거·생활 일기 체크리스트</text>
+  <text x="600" y="138" text-anchor="middle" font-size="38" font-weight="800" fill="#4A2C35">전월세 계약 전·당일·후 안전 점검</text>
+  <text x="600" y="170" text-anchor="middle" font-size="19" fill="#7D5A64">도장 찍기 전부터 이사 후까지, 내 보증금을 지키는 세 번의 약속</text>
+
+  <!-- Card 1: 계약 전 -->
+  <g transform="translate(65, 200)">
+    <rect width="335" height="390" rx="22" fill="#FFF0F3" stroke="#EFA9BA" stroke-width="2.5"/>
+    <rect x="24" y="22" width="122" height="38" rx="19" fill="#E07A96"/>
+    <text x="85" y="48" text-anchor="middle" font-size="21" font-weight="700" fill="#FFFFFF">1. 계약 전</text>
+    <text x="24" y="92" font-size="22" font-weight="800" fill="#5A2F3B">집과 서류 먼저 보기</text>
+
+    <g transform="translate(24, 122)">
+      <rect width="26" height="26" rx="7" fill="#FFFFFF" stroke="#E07A96" stroke-width="2.5"/>
+      <path d="M6 13 L11 18 L20 8" fill="none" stroke="#E07A96" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="20" font-size="18" font-weight="700" fill="#4A2C35">등기부 갑구 소유자 확인</text>
+      <text x="38" y="42" font-size="15" fill="#7D5A64">압류·가압류·경매 여부 점검</text>
+    </g>
+
+    <g transform="translate(24, 194)">
+      <rect width="26" height="26" rx="7" fill="#FFFFFF" stroke="#E07A96" stroke-width="2.5"/>
+      <path d="M6 13 L11 18 L20 8" fill="none" stroke="#E07A96" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="20" font-size="18" font-weight="700" fill="#4A2C35">을구 근저당·빚 확인</text>
+      <text x="38" y="42" font-size="15" fill="#7D5A64">선순위 채권 비율 꼭 따지기</text>
+    </g>
+
+    <g transform="translate(24, 266)">
+      <rect width="26" height="26" rx="7" fill="#FFFFFF" stroke="#E07A96" stroke-width="2.5"/>
+      <path d="M6 13 L11 18 L20 8" fill="none" stroke="#E07A96" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="20" font-size="18" font-weight="700" fill="#4A2C35">위반건축물·보증 가입 여부</text>
+      <text x="38" y="42" font-size="15" fill="#7D5A64">HUG·HF 반환보증 미리 조회</text>
+    </g>
+
+    <rect x="24" y="330" width="287" height="38" rx="12" fill="#FFFFFF" fill-opacity="0.85"/>
+    <text x="167" y="355" text-anchor="middle" font-size="15" font-weight="700" fill="#A64D68">인터넷등기소 열람 1,100원</text>
+  </g>
+
+  <!-- Card 2: 계약 당일 -->
+  <g transform="translate(432, 200)">
+    <rect width="335" height="390" rx="22" fill="#FFF9F0" stroke="#F1C9A5" stroke-width="2.5"/>
+    <rect x="24" y="22" width="136" height="38" rx="19" fill="#D98B66"/>
+    <text x="92" y="48" text-anchor="middle" font-size="21" font-weight="700" fill="#FFFFFF">2. 계약 당일</text>
+    <text x="24" y="92" font-size="22" font-weight="800" fill="#5A392C">도장 찍기 전 재확인</text>
+
+    <g transform="translate(24, 122)">
+      <rect width="26" height="26" rx="7" fill="#FFFFFF" stroke="#D98B66" stroke-width="2.5"/>
+      <path d="M6 13 L11 18 L20 8" fill="none" stroke="#D98B66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="20" font-size="18" font-weight="700" fill="#4A2C35">등기부등본 새로 발급</text>
+      <text x="38" y="42" font-size="15" fill="#7D5A64">그날 변동 사항 없는지 재열람</text>
+    </g>
+
+    <g transform="translate(24, 194)">
+      <rect width="26" height="26" rx="7" fill="#FFFFFF" stroke="#D98B66" stroke-width="2.5"/>
+      <path d="M6 13 L11 18 L20 8" fill="none" stroke="#D98B66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="20" font-size="18" font-weight="700" fill="#4A2C35">집주인 신분·계좌 일치</text>
+      <text x="38" y="42" font-size="15" fill="#7D5A64">계약서 영문명·등록번호 점검</text>
+    </g>
+
+    <g transform="translate(24, 266)">
+      <rect width="26" height="26" rx="7" fill="#FFFFFF" stroke="#D98B66" stroke-width="2.5"/>
+      <path d="M6 13 L11 18 L20 8" fill="none" stroke="#D98B66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="20" font-size="18" font-weight="700" fill="#4A2C35">보증보험 특약 문구 넣기</text>
+      <text x="38" y="42" font-size="15" fill="#7D5A64">가입 거절 시 계약 해제 조건</text>
+    </g>
+
+    <rect x="24" y="330" width="287" height="38" rx="12" fill="#FFFFFF" fill-opacity="0.85"/>
+    <text x="167" y="355" text-anchor="middle" font-size="15" font-weight="700" fill="#9E5B3C">등기부 무인·인터넷 발급 1,400원</text>
+  </g>
+
+  <!-- Card 3: 계약 후 -->
+  <g transform="translate(799, 200)">
+    <rect width="335" height="390" rx="22" fill="#FCEEF2" stroke="#E5A9BD" stroke-width="2.5"/>
+    <rect x="24" y="22" width="122" height="38" rx="19" fill="#C46B8C"/>
+    <text x="85" y="48" text-anchor="middle" font-size="21" font-weight="700" fill="#FFFFFF">3. 계약 후</text>
+    <text x="24" y="92" font-size="22" font-weight="800" fill="#522B3A">입주 당일 권리 지키기</text>
+
+    <g transform="translate(24, 122)">
+      <rect width="26" height="26" rx="7" fill="#FFFFFF" stroke="#C46B8C" stroke-width="2.5"/>
+      <path d="M6 13 L11 18 L20 8" fill="none" stroke="#C46B8C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="20" font-size="18" font-weight="700" fill="#4A2C35">전입신고 + 확정일자</text>
+      <text x="38" y="42" font-size="15" fill="#7D5A64">다음 날 0시 대항력 발생</text>
+    </g>
+
+    <g transform="translate(24, 194)">
+      <rect width="26" height="26" rx="7" fill="#FFFFFF" stroke="#C46B8C" stroke-width="2.5"/>
+      <path d="M6 13 L11 18 L20 8" fill="none" stroke="#C46B8C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="20" font-size="18" font-weight="700" fill="#4A2C35">외국인은 체류지 변경신고</text>
+      <text x="38" y="42" font-size="15" fill="#7D5A64">15일 기한 기다리지 말고 당일</text>
+    </g>
+
+    <g transform="translate(24, 266)">
+      <rect width="26" height="26" rx="7" fill="#FFFFFF" stroke="#C46B8C" stroke-width="2.5"/>
+      <path d="M6 13 L11 18 L20 8" fill="none" stroke="#C46B8C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="38" y="20" font-size="18" font-weight="700" fill="#4A2C35">반환보증 신청 기한 엄수</text>
+      <text x="38" y="42" font-size="15" fill="#7D5A64">신규 3개월 이내 (잔금·전입 기준)</text>
+    </g>
+
+    <rect x="24" y="330" width="287" height="38" rx="12" fill="#FFFFFF" fill-opacity="0.85"/>
+    <text x="167" y="355" text-anchor="middle" font-size="15" font-weight="700" fill="#8C4356">보증료 최대 40만 원 지원(요건 시)</text>
+  </g>
+
+  <!-- Connecting arrows -->
+  <path d="M404 395 L426 395" stroke="#D98B66" stroke-width="4" stroke-linecap="round"/>
+  <path d="M419 387 L427 395 L419 403" fill="none" stroke="#D98B66" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M771 395 L793 395" stroke="#C46B8C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M786 387 L794 395 L786 403" fill="none" stroke="#C46B8C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Footer -->
+  <text x="600" y="622" text-anchor="middle" font-size="15" fill="#8F6E78">AI Korea · 주거·생활 (2026-12-21) | 대법원 등기수수료 규칙 · 주택임대차보호법 · 출입국관리법 · HUG 기준 반영</text>
+</svg>
