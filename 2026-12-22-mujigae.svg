@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">겨울 전주 한옥마을 하루</title>
+<desc id="desc">무지개빛 겨울 하늘 아래 눈 덮인 한옥 지붕과 언덕 위 오목대 누각</desc>
+<defs>
+<linearGradient id="sky" x2="1" y2="1" gradientUnits="objectBoundingBox">
+<stop stop-color="#ffe2eb"/><stop offset=".24" stop-color="#ffead6"/>
+<stop offset=".45" stop-color="#fff2c9"/><stop offset=".64" stop-color="#def2de"/>
+<stop offset=".82" stop-color="#d8ecff"/><stop offset="1" stop-color="#e9ddfb"/>
+</linearGradient>
+<g id="hanok">
+<path fill="#e8bd9f" d="M-83 0H83V67H-83Z"/>
+<path fill="#8cfff1" d="M-67 13h34v31h-34zM33 13h34v31H33z"/>
+<path fill="#a87883" d="M-19 11h38v56h-38z"/>
+<path fill="none" stroke="#906a77" stroke-width="4" d="M-83 2v65m57-65v65m52-65v65m57-65v65M-83 48H83"/>
+<path fill="#545172" d="M-120 7Q-79-8-64-48Q0-38 64-48Q79-8 120 7Q0 28-120 7Z"/>
+<path fill="none" stroke="#fffafb" stroke-width="8" stroke-linecap="round" d="M-66-48Q0-38 66-48M-113 5Q0 22 113 5"/>
+<path fill="none" stroke="#9388ae" stroke-width="3" d="M-50-35q-7 25-32 44m62-41q-2 25-13 45m53-45q2 25 13 45m17-48q7 25 32 44"/>
+</g>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<circle cx="996" cy="184" r="54" fill="#fff7df"/>
+<text x="600" y="135" text-anchor="middle" font-family="sans-serif" font-size="66" font-weight="bold" fill="#423952">겨울 전주 한옥마을 하루</text>
+<path fill="#b9acd9" d="M0 422Q174 338 356 398Q565 269 756 365Q947 247 1200 369V675H0Z"/>
+<g transform="translate(906 326)" fill="#605477">
+<path d="M-71 0Q-42-13-33-35Q0-29 33-35Q42-13 71 0Q0 10-71 0Z"/>
+<path d="M-48 5h8v37h-8zM-18 5h8v37h-8zM10 5h8v37h-8zM40 5h8v37h-8zM-59 39H59v8H-59Z"/>
+<path fill="none" stroke="#fff9fb" stroke-width="5" stroke-linecap="round" d="M-35-35Q0-29 35-35"/>
+</g>
+<path fill="#faf7ff" d="M0 490Q235 426 458 483Q737 422 937 470Q1064 441 1200 466V675H0Z"/>
+<use href="#hanok" transform="translate(205 505) scale(1.34)"/>
+<use href="#hanok" transform="translate(436 468) scale(.86)"/>
+<use href="#hanok" transform="translate(752 495) scale(1.12)"/>
+<use href="#hanok" transform="translate(1013 530) scale(1.38)"/>
+<path fill="#fffafd" d="M0 604Q162 571 335 609Q551 651 742 600Q962 565 1200 621V675H0Z"/>
+<path fill="none" stroke="#e1cfea" stroke-width="6" stroke-linecap="round" d="M431 648Q495 619 568 613Q612 609 654 578"/>
+<g fill="#fff" opacity=".86">
+<circle cx="92" cy="242" r="5"/><circle cx="183" cy="307" r="4"/>
+<circle cx="326" cy="229" r="6"/><circle cx="465" cy="282" r="4"/>
+<circle cx="583" cy="222" r="5"/><circle cx="717" cy="260" r="4"/>
+<circle cx="824" cy="208" r="6"/><circle cx="1054" cy="260" r="5"/>
+<circle cx="1128" cy="211" r="4"/><circle cx="1137" cy="364" r="6"/>
+</g>
+</svg>
