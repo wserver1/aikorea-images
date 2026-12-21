@@ -1,26 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
-<rect width="1200" height="675" fill="#EAF6F7"/>
-<rect x="60" y="60" width="1080" height="555" rx="36" fill="#FFFFFF"/>
-<text x="100" y="140" font-size="46" font-weight="bold" fill="#0E6B7A">서울 기후동행카드, 이렇게 타요</text>
-<line x1="140" y1="300" x2="1060" y2="300" stroke="#14A3B4" stroke-width="18" stroke-linecap="round"/>
-<g text-anchor="middle">
-<circle cx="190" cy="300" r="52" fill="#fff" stroke="#0E6B7A" stroke-width="10"/>
-<text x="190" y="320" font-size="44">🎫</text>
-<text x="190" y="420" font-size="32" font-weight="bold" fill="#123">카드 구입</text>
-<text x="190" y="465" font-size="25" fill="#456">실물 3,000원</text>
-<circle cx="460" cy="300" r="52" fill="#fff" stroke="#0E6B7A" stroke-width="10"/>
-<text x="460" y="320" font-size="44">💳</text>
-<text x="460" y="420" font-size="32" font-weight="bold" fill="#123">권종 충전</text>
-<text x="460" y="465" font-size="25" fill="#456">30일 62,000원</text>
-<circle cx="730" cy="300" r="52" fill="#fff" stroke="#0E6B7A" stroke-width="10"/>
-<text x="730" y="320" font-size="44">🚇</text>
-<text x="730" y="420" font-size="32" font-weight="bold" fill="#123">지하철·버스</text>
-<text x="730" y="465" font-size="25" fill="#456">서울 시내 무제한</text>
-<circle cx="1000" cy="300" r="52" fill="#fff" stroke="#0E6B7A" stroke-width="10"/>
-<text x="1000" y="320" font-size="44">🚲</text>
-<text x="1000" y="420" font-size="32" font-weight="bold" fill="#123">따릉이</text>
-<text x="1000" y="465" font-size="25" fill="#456">+3,000원 옵션</text>
-</g>
-<rect x="100" y="520" width="1000" height="58" rx="29" fill="#FFF3D6"/>
-<text x="600" y="559" text-anchor="middle" font-size="27" fill="#7A5510">⚠️ 신분당선·공항버스·광역버스는 제외 · 승하차 모두 태그</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">서울 기후동행카드 단기권 이용 안내</title>
+<desc id="desc">일반 단기권 가격과 구매·충전·이용 순서, 따릉이 제외 및 인천공항 승차 불가 주의사항을 정리한 자체 제작 도표. 2026년 12월 22일 확인 기준.</desc>
+<rect width="1200" height="675" fill="#eff9fb"/>
+<g font-family="sans-serif" fill="#123d49">
+<text x="60" y="76" font-size="42" font-weight="700">서울 기후동행카드 · 관광객 단기권</text>
+<text x="62" y="118" font-size="23">2026.12.22 확인 기준 · 실물카드값 3,000원 별도</text>
+<path d="M115 216 H1085" fill="none" stroke="#159c98" stroke-width="12" stroke-linecap="round"/>
+<g fill="#fff" stroke="#159c98" stroke-width="8"><circle cx="115" cy="216" r="18"/><circle cx="355" cy="216" r="18"/><circle cx="595" cy="216" r="18"/><circle cx="835" cy="216" r="18"/><circle cx="1085" cy="216" r="18"/></g>
+<g text-anchor="middle" font-size="30" font-weight="700"><text x="115" y="184">1일권</text><text x="355" y="184">2일권</text><text x="595" y="184">3일권</text><text x="835" y="184">5일권</text><text x="1085" y="184">7일권</text></g>
+<g text-anchor="middle" font-size="31"><text x="115" y="274">5,000원</text><text x="355" y="274">8,000원</text><text x="595" y="274">10,000원</text><text x="835" y="274">15,000원</text><text x="1085" y="274">20,000원</text></g>
+<rect x="60" y="315" width="1080" height="155" rx="24" fill="#fff"/>
+<path d="M135 365 H1065" fill="none" stroke="#60bce6" stroke-width="9"/>
+<g fill="#fff" stroke="#60bce6" stroke-width="7"><circle cx="150" cy="365" r="15"/><circle cx="600" cy="365" r="15"/><circle cx="1050" cy="365" r="15"/></g>
+<g font-size="30" font-weight="700" text-anchor="middle"><text x="210" y="423">카드 구매</text><text x="600" y="423">이용 당일 충전</text><text x="990" y="423">승차·하차 태그</text></g>
+<rect x="60" y="495" width="1080" height="112" rx="22" fill="#d9f0ee"/>
+<text x="85" y="538" font-size="28" font-weight="700">따릉이·한강버스 제외 · 1인 1카드 · 사전충전 불가</text>
+<text x="85" y="580" font-size="27">인천공항역: 범위 안에서 출발해 하차 가능 / 공항역 승차 불가</text>
+<text x="62" y="646" font-size="21">가격은 일반권 기준 · 서울시 단기권 안내와 FAQ 대조 · 자체 제작 개념도</text>
+</g></svg>
