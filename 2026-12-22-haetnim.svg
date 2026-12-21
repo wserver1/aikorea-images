@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#FFF6E8"/>
+  <circle cx="1075" cy="105" r="58" fill="#F9B233"/>
+  <g stroke="#F97316" stroke-width="10" stroke-linecap="round">
+    <line x1="1075" y1="12" x2="1075" y2="34"/><line x1="1160" y1="50" x2="1144" y2="66"/>
+    <line x1="1175" y1="125" x2="1150" y2="122"/><line x1="980" y1="125" x2="1002" y2="120"/>
+    <line x1="995" y1="45" x2="1012" y2="62"/>
+  </g>
+  <text x="70" y="92" font-size="46" font-weight="700" fill="#9A3412">외국인 연말정산 일정 흐름도</text>
+  <text x="72" y="140" font-size="26" fill="#7C4A21">햇님과 함께 1년 세금을 정산해요</text>
+  <line x1="150" y1="400" x2="1050" y2="400" stroke="#F59E0B" stroke-width="8" stroke-linecap="round"/>
+  <g text-anchor="middle" font-weight="700">
+    <circle cx="150" cy="400" r="72" fill="#FFE1B0" stroke="#F97316" stroke-width="5"/>
+    <text x="150" y="386" font-size="27" fill="#9A3412">매월 급여</text>
+    <text x="150" y="424" font-size="23" fill="#7C4A21">원천징수</text>
+    <circle cx="375" cy="400" r="72" fill="#FFD08A" stroke="#F97316" stroke-width="5"/>
+    <text x="375" y="386" font-size="27" fill="#9A3412">1월 중순</text>
+    <text x="375" y="424" font-size="23" fill="#7C4A21">간소화 자료</text>
+    <circle cx="600" cy="400" r="72" fill="#FFB35C" stroke="#EA580C" stroke-width="5"/>
+    <text x="600" y="386" font-size="27" fill="#7C2D12">1~2월</text>
+    <text x="600" y="424" font-size="23" fill="#7C2D12">회사에 제출</text>
+    <circle cx="825" cy="400" r="72" fill="#FB923C" stroke="#EA580C" stroke-width="5"/>
+    <text x="825" y="386" font-size="27" fill="#7C2D12">2월 급여</text>
+    <text x="825" y="424" font-size="23" fill="#7C2D12">환급·추가납부</text>
+    <circle cx="1050" cy="400" r="72" fill="#F97316" stroke="#9A3412" stroke-width="5"/>
+    <text x="1050" y="386" font-size="27" fill="#FFFFFF">5월</text>
+    <text x="1050" y="424" font-size="23" fill="#FFFFFF">종합소득세</text>
+  </g>
+  <g font-size="30" fill="#EA580C" text-anchor="middle" font-weight="700">
+    <text x="262" y="410">▶</text><text x="487" y="410">▶</text><text x="712" y="410">▶</text><text x="937" y="410">▶</text>
+  </g>
+  <rect x="70" y="535" width="1060" height="82" rx="20" fill="#FFFFFF" stroke="#FDBA74" stroke-width="3"/>
+  <text x="600" y="586" text-anchor="middle" font-size="27" fill="#9A3412">놓친 공제는 5월 종합소득세 신고 또는 경정청구로 다시 확인하세요</text>
+</svg>
