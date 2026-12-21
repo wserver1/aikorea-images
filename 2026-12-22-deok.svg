@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="고용24 구직신청과 구직활동 확인 절차를 나타낸 보라·민트색 퀘스트 맵">
+  <rect width="1200" height="675" rx="32" fill="#21183d"/>
+  <path d="M150 330 C300 330 310 210 450 210 S590 330 720 330 S850 470 1030 470" fill="none" stroke="#61e6c1" stroke-width="12" stroke-linecap="round" stroke-dasharray="2 22"/>
+  <text x="60" y="85" fill="#ffffff" font-size="42" font-weight="700" font-family="sans-serif">고용24 취업 퀘스트</text>
+  <text x="60" y="132" fill="#c9baff" font-size="24" font-family="sans-serif">구직신청 → 실제 활동 → 증빙 확인</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <circle cx="150" cy="330" r="66" fill="#8d6bff"/><text x="150" y="320" fill="#fff" font-size="28" font-weight="700">1</text><text x="150" y="355" fill="#fff" font-size="20">로그인</text>
+    <circle cx="450" cy="210" r="66" fill="#8d6bff"/><text x="450" y="200" fill="#fff" font-size="28" font-weight="700">2</text><text x="450" y="235" fill="#fff" font-size="20">구직신청</text>
+    <circle cx="720" cy="330" r="66" fill="#8d6bff"/><text x="720" y="320" fill="#fff" font-size="28" font-weight="700">3</text><text x="720" y="355" fill="#fff" font-size="20">지원·면접</text>
+    <circle cx="1030" cy="470" r="66" fill="#36cda7"/><text x="1030" y="460" fill="#21183d" font-size="28" font-weight="700">4</text><text x="1030" y="495" fill="#21183d" font-size="20">증빙 제출</text>
+  </g>
+  <rect x="90" y="555" width="1020" height="70" rx="18" fill="#332753"/>
+  <text x="600" y="600" text-anchor="middle" fill="#92f2d8" font-size="25" font-weight="700" font-family="sans-serif">주의: 구직등록만으로 실업인정이 완료되지는 않습니다</text>
+</svg>
