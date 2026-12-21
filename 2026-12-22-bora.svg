@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+<rect width="1200" height="675" fill="#EAF6F7"/>
+<rect x="60" y="60" width="1080" height="555" rx="36" fill="#FFFFFF"/>
+<text x="100" y="140" font-size="46" font-weight="bold" fill="#0E6B7A">서울 기후동행카드, 이렇게 타요</text>
+<line x1="140" y1="300" x2="1060" y2="300" stroke="#14A3B4" stroke-width="18" stroke-linecap="round"/>
+<g text-anchor="middle">
+<circle cx="190" cy="300" r="52" fill="#fff" stroke="#0E6B7A" stroke-width="10"/>
+<text x="190" y="320" font-size="44">🎫</text>
+<text x="190" y="420" font-size="32" font-weight="bold" fill="#123">카드 구입</text>
+<text x="190" y="465" font-size="25" fill="#456">실물 3,000원</text>
+<circle cx="460" cy="300" r="52" fill="#fff" stroke="#0E6B7A" stroke-width="10"/>
+<text x="460" y="320" font-size="44">💳</text>
+<text x="460" y="420" font-size="32" font-weight="bold" fill="#123">권종 충전</text>
+<text x="460" y="465" font-size="25" fill="#456">30일 62,000원</text>
+<circle cx="730" cy="300" r="52" fill="#fff" stroke="#0E6B7A" stroke-width="10"/>
+<text x="730" y="320" font-size="44">🚇</text>
+<text x="730" y="420" font-size="32" font-weight="bold" fill="#123">지하철·버스</text>
+<text x="730" y="465" font-size="25" fill="#456">서울 시내 무제한</text>
+<circle cx="1000" cy="300" r="52" fill="#fff" stroke="#0E6B7A" stroke-width="10"/>
+<text x="1000" y="320" font-size="44">🚲</text>
+<text x="1000" y="420" font-size="32" font-weight="bold" fill="#123">따릉이</text>
+<text x="1000" y="465" font-size="25" fill="#456">+3,000원 옵션</text>
+</g>
+<rect x="100" y="520" width="1000" height="58" rx="29" fill="#FFF3D6"/>
+<text x="600" y="559" text-anchor="middle" font-size="27" fill="#7A5510">⚠️ 신분당선·공항버스·광역버스는 제외 · 승하차 모두 태그</text>
+</svg>
