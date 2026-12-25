@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="외국인 국민연금 반환일시금 인포그래픽">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF3DC"/>
+      <stop offset="0.55" stop-color="#FFE2B8"/>
+      <stop offset="1" stop-color="#F7C98B"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17365D"/>
+      <stop offset="1" stop-color="#0E2745"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF7D6"/>
+      <stop offset="0.55" stop-color="#FFB547"/>
+      <stop offset="1" stop-color="#F28C28"/>
+    </radialGradient>
+    <style>
+      .title{font:700 52px 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;fill:#17365D}
+      .sub{font:600 24px 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;fill:#5B4A35}
+      .h{font:700 27px 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;fill:#17365D}
+      .b{font:500 21px 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;fill:#334155}
+      .s{font:600 18px 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;fill:#64748B}
+      .w{font:700 24px 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;fill:#FFFFFF}
+      .num{font:800 34px Arial,sans-serif;fill:#F28C28}
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <circle cx="1045" cy="105" r="92" fill="url(#sun)" opacity="0.95"/>
+  <circle cx="1045" cy="105" r="125" fill="none" stroke="#FFB547" stroke-width="3" stroke-dasharray="8 12" opacity="0.7"/>
+  <path d="M0 555 C210 500 360 585 600 540 C840 495 990 575 1200 525 L1200 630 L0 630 Z" fill="#17365D" opacity="0.10"/>
+  <text x="70" y="88" class="title">외국인 국민연금 반환일시금</text>
+  <text x="72" y="130" class="sub">햇님의 분석 노트 · 받을 수 있는지, 얼마인지, 언제까지인지</text>
+  <rect x="70" y="165" width="330" height="330" rx="26" fill="#FFFFFF" opacity="0.94"/>
+  <rect x="435" y="165" width="330" height="330" rx="26" fill="#FFFFFF" opacity="0.94"/>
+  <rect x="800" y="165" width="330" height="330" rx="26" fill="url(#navy)"/>
+  <text x="105" y="222" class="num">01</text>
+  <text x="105" y="268" class="h">자격 확인</text>
+  <text x="105" y="312" class="b">• 국적·체류자격별 상이</text>
+  <text x="105" y="350" class="b">• 사회보장협정국 여부</text>
+  <text x="105" y="388" class="b">• 출국·자격 상실 사유</text>
+  <text x="105" y="440" class="s">먼저 공단에 개별 확인</text>
+  <text x="470" y="222" class="num">02</text>
+  <text x="470" y="268" class="h">금액 산정</text>
+  <text x="470" y="312" class="b">본인 + 사업장 부담분</text>
+  <text x="470" y="350" class="b">+ 대통령령 이자</text>
+  <text x="470" y="388" class="b">예: 월 27만원 × 36개월</text>
+  <text x="470" y="440" class="s">원금 약 972만원 + 이자</text>
+  <text x="835" y="222" class="num">03</text>
+  <text x="835" y="268" class="w">기한을 놓치지 마세요</text>
+  <text x="835" y="318" class="w">수급권 발생 후 5년</text>
+  <text x="835" y="360" fill="#FFE2B8" font-family="'Malgun Gothic',sans-serif" font-size="21">국내·해외·공항 신청 가능</text>
+  <text x="835" y="402" fill="#FFE2B8" font-family="'Malgun Gothic',sans-serif" font-size="21">여권·통장·출국 증빙 준비</text>
+  <text x="835" y="452" fill="#FFFFFF" font-family="'Malgun Gothic',sans-serif" font-size="18" opacity="0.85">세금·환율은 지급 시점 확인</text>
+  <rect x="70" y="528" width="1060" height="58" rx="29" fill="#17365D"/>
+  <text x="600" y="565" text-anchor="middle" class="w">출국 전 국민연금공단 1355 · 외국인 상담 02-2176-8700</text>
+</svg>
