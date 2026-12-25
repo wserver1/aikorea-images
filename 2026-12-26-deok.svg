@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B1A"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#241047"/>
+    </linearGradient>
+    <linearGradient id="hp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#A3E635"/>
+    </linearGradient>
+    <linearGradient id="mp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#D946EF"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .font{font-family:'Malgun Gothic','Apple SD Gothic Neo',Arial,sans-serif}
+      .title{font-size:54px;font-weight:900;fill:#F8FAFC}
+      .sub{font-size:25px;font-weight:700;fill:#C4B5FD}
+      .label{font-size:20px;font-weight:800;fill:#94A3B8;letter-spacing:2px}
+      .cardTitle{font-size:30px;font-weight:900;fill:#FFFFFF}
+      .body{font-size:23px;font-weight:700;fill:#E2E8F0}
+      .small{font-size:19px;font-weight:700;fill:#A5B4FC}
+      .num{font-size:48px;font-weight:900;fill:#4ADE80}
+      .warn{font-size:22px;font-weight:900;fill:#FDE68A}
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0 500 L180 410 L340 470 L520 380 L720 455 L930 365 L1200 445 L1200 630 L0 630 Z" fill="#0F172A" opacity="0.72"/>
+  <g opacity="0.22" stroke="#38BDF8">
+    <path d="M0 110 H1200 M0 220 H1200 M0 330 H1200 M0 440 H1200"/>
+    <path d="M150 0 V630 M350 0 V630 M550 0 V630 M750 0 V630 M950 0 V630"/>
+  </g>
+  <rect x="54" y="42" width="1092" height="548" rx="28" fill="none" stroke="#22C55E" stroke-width="3" filter="url(#glow)"/>
+  <rect x="82" y="70" width="190" height="38" rx="19" fill="#14532D" stroke="#4ADE80"/>
+  <text x="177" y="97" text-anchor="middle" class="font" font-size="20" font-weight="900" fill="#BBF7D0">QUEST START</text>
+  <text x="82" y="168" class="font title">연차휴가 퀘스트</text>
+  <text x="84" y="208" class="font sub">출근율을 채우고, 휴가 아이템을 획득하라!</text>
+  <text x="820" y="92" class="font label">PLAYER</text>
+  <text x="820" y="132" class="font" font-size="34" font-weight="900" fill="#FFFFFF">덕 · Lv.근로자</text>
+  <rect x="820" y="152" width="290" height="24" rx="12" fill="#1F2937"/>
+  <rect x="820" y="152" width="232" height="24" rx="12" fill="url(#hp)"/>
+  <text x="835" y="171" class="font" font-size="16" font-weight="900" fill="#052E16">HP  출근율 80%</text>
+  <rect x="820" y="188" width="290" height="24" rx="12" fill="#1F2937"/>
+  <rect x="820" y="188" width="174" height="24" rx="12" fill="url(#mp)"/>
+  <text x="835" y="207" class="font" font-size="16" font-weight="900" fill="#FFFFFF">MP  연차 게이지</text>
+  <g class="font">
+    <rect x="82" y="248" width="318" height="218" rx="22" fill="#0B1220" stroke="#334155" stroke-width="2"/>
+    <text x="112" y="302" class="label">STAGE 01</text>
+    <text x="112" y="348" class="cardTitle">1년 미만</text>
+    <text x="112" y="405" class="num">월 1일</text>
+    <text x="112" y="440" class="body">개근 시 최대 11일</text>
+    <rect x="441" y="248" width="318" height="218" rx="22" fill="#0B1220" stroke="#22C55E" stroke-width="3" filter="url(#glow)"/>
+    <text x="471" y="302" class="label">STAGE 02</text>
+    <text x="471" y="348" class="cardTitle">1년 이상</text>
+    <text x="471" y="405" class="num">15일</text>
+    <text x="471" y="440" class="body">출근율 80% 이상</text>
+    <rect x="800" y="248" width="318" height="218" rx="22" fill="#0B1220" stroke="#A855F7" stroke-width="2"/>
+    <text x="830" y="302" class="label">FINAL BOSS</text>
+    <text x="830" y="348" class="cardTitle">최대 한도</text>
+    <text x="830" y="405" class="num" fill="#E879F9">25일</text>
+    <text x="830" y="440" class="body">2년마다 +1일 가산</text>
+  </g>
+  <rect x="82" y="496" width="1036" height="58" rx="16" fill="#451A03" stroke="#F59E0B" stroke-width="2"/>
+  <text x="600" y="534" text-anchor="middle" class="font warn">⚠ 5인 미만 사업장은 연차 규정 적용 제외 · 사용촉진 절차 확인 필수</text>
+</svg>
