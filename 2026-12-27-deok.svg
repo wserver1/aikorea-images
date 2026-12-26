@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient><linearGradient id="hp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6b35"/><stop offset="1" stop-color="#ffa62b"/></linearGradient><linearGradient id="mp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00c2a8"/><stop offset="1" stop-color="#00f5c8"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g stroke="#21262d"><path d="M0 105H1200M0 210H1200M0 315H1200M0 420H1200M0 525H1200"/><path d="M200 0V630M400 0V630M600 0V630M800 0V630M1000 0V630"/></g>
+<rect x="40" y="30" width="1120" height="92" rx="10" fill="#0d1117" stroke="#ff6b35" stroke-width="2"/>
+<text x="70" y="72" font-family="sans-serif" font-size="34" font-weight="bold" fill="#ffffff">⚔ 급여명세서 퀘스트 : 4대보험 공제 격파</text>
+<text x="70" y="104" font-family="sans-serif" font-size="17" fill="#8b949e">QUEST LOG · AI Korea 덕(Duck) · 카테고리 취업·근로 · 2026.12.27</text>
+<rect x="890" y="48" width="240" height="56" rx="8" fill="#21262d" stroke="#00f5c8"/><text x="1010" y="84" text-anchor="middle" font-family="monospace" font-size="20" font-weight="bold" fill="#00f5c8">LV. 월급 300만 원</text>
+<g font-family="sans-serif">
+<rect x="40" y="150" width="700" height="340" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<text x="70" y="190" font-size="21" font-weight="bold" fill="#ffa62b">▣ 스탯창 — 근로자 부담 요율 (2026년)</text>
+<text x="70" y="238" font-size="18" fill="#e6edf3">국민연금</text><rect x="230" y="218" width="330" height="22" rx="6" fill="#21262d"/><rect x="230" y="218" width="190" height="22" rx="6" fill="url(#hp)"/><text x="580" y="238" font-size="18" font-weight="bold" fill="#ffa62b">4.75%</text>
+<text x="70" y="288" font-size="18" fill="#e6edf3">건강보험</text><rect x="230" y="268" width="330" height="22" rx="6" fill="#21262d"/><rect x="230" y="268" width="142" height="22" rx="6" fill="url(#hp)"/><text x="580" y="288" font-size="18" font-weight="bold" fill="#ffa62b">3.595%</text>
+<text x="70" y="338" font-size="18" fill="#e6edf3">장기요양</text><rect x="230" y="318" width="330" height="22" rx="6" fill="#21262d"/><rect x="230" y="318" width="37" height="22" rx="6" fill="url(#mp)"/><text x="580" y="338" font-size="18" font-weight="bold" fill="#00f5c8">건보료의 13.14%</text>
+<text x="70" y="388" font-size="18" fill="#e6edf3">고용보험</text><rect x="230" y="368" width="330" height="22" rx="6" fill="#21262d"/><rect x="230" y="368" width="36" height="22" rx="6" fill="url(#mp)"/><text x="580" y="388" font-size="18" font-weight="bold" fill="#00f5c8">0.9%</text>
+<text x="70" y="438" font-size="18" fill="#e6edf3">산재보험</text><rect x="230" y="418" width="330" height="22" rx="6" fill="#21262d" stroke="#30363d" stroke-dasharray="5 4"/><text x="580" y="438" font-size="18" font-weight="bold" fill="#8b949e">0% · 사업주 전액</text>
+<text x="70" y="472" font-size="15" fill="#8b949e">※ 국민연금 2026년 총 9.5%(근로자 4.75%) · 건강보험 총 7.19%(절반 부담)</text>
+<rect x="770" y="150" width="390" height="340" rx="12" fill="#161b22" stroke="#00f5c8" stroke-width="2"/>
+<text x="800" y="190" font-size="21" font-weight="bold" fill="#00f5c8">▣ 전투 결과 — 월급 300만 원</text>
+<g font-size="18" fill="#e6edf3"><text x="800" y="232">국민연금</text><text x="800" y="270">건강보험</text><text x="800" y="308">장기요양</text><text x="800" y="346">고용보험</text></g>
+<g font-size="18" font-weight="bold" fill="#ffffff" text-anchor="end"><text x="1130" y="232">142,500원</text><text x="1130" y="270">107,850원</text><text x="1130" y="308">약 14,172원</text><text x="1130" y="346">27,000원</text></g>
+<line x1="800" y1="372" x2="1130" y2="372" stroke="#30363d" stroke-width="2"/>
+<text x="800" y="410" font-size="19" fill="#ffa62b">공제 합계</text><text x="1130" y="410" text-anchor="end" font-size="22" font-weight="bold" fill="#ff6b35">약 291,522원</text>
+<text x="800" y="448" font-size="15" fill="#8b949e">소득세·지방소득세는 별도 공제</text><text x="800" y="472" font-size="15" fill="#8b949e">비과세 식대 월 20만 원 한도</text>
+<rect x="40" y="518" width="1120" height="76" rx="12" fill="#21262d" stroke="#ffa62b" stroke-width="2"/>
+<text x="70" y="552" font-size="19" font-weight="bold" fill="#ffffff">🏆 퀘스트 클리어 조건 : 명세서 받고 · 요율 대조하고 · 이상하면 회사 → 공단 순서로 문의</text>
+<text x="70" y="580" font-size="15" fill="#8b949e">출처 : 국민연금공단 · 국민건강보험공단 · 고용보험 · 근로복지공단 · 고용노동부 (2026.12.27 확인)</text>
+</g></svg>
