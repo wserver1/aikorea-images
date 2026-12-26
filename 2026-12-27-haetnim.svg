@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F274E"/><stop offset="1" stop-color="#1B3A66"/></linearGradient><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB35C"/><stop offset="1" stop-color="#F26722"/></linearGradient><filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#000" flood-opacity="0.22"/></filter></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g stroke="#F6A24A" stroke-width="6" stroke-linecap="round" opacity="0.85"><line x1="112" y1="52" x2="112" y2="30"/><line x1="70" y1="72" x2="54" y2="56"/><line x1="154" y1="72" x2="170" y2="56"/><line x1="56" y1="112" x2="34" y2="112"/><line x1="168" y1="112" x2="190" y2="112"/></g>
+<circle cx="112" cy="112" r="38" fill="url(#sun)"/><circle cx="112" cy="112" r="48" fill="none" stroke="#FFCF8A" stroke-width="3" opacity="0.55"/>
+<text x="210" y="96" fill="#FFFFFF" font-size="40" font-weight="800">외국인 신용카드·체크카드 발급 조건과 신용점수</text>
+<text x="212" y="136" fill="#FFCF8A" font-size="21" font-weight="700">AI Korea · 햇님의 금융 분석 노트 · 2026.12.27</text>
+<rect x="70" y="168" width="330" height="250" rx="20" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="100" y="212" fill="#14213D" font-size="27" font-weight="800">체크카드 vs 신용카드</text>
+<line x1="100" y1="230" x2="370" y2="230" stroke="#F26722" stroke-width="4" stroke-linecap="round"/>
+<text x="100" y="272" fill="#263A5E" font-size="20" font-weight="700">체크카드</text><text x="232" y="272" fill="#5A6A86" font-size="18">계좌 개설 즉시 발급</text>
+<text x="100" y="312" fill="#263A5E" font-size="20" font-weight="700">신용카드</text><text x="232" y="312" fill="#5A6A86" font-size="18">소득·재직 심사 필수</text>
+<text x="100" y="352" fill="#263A5E" font-size="20" font-weight="700">신용점수</text><text x="232" y="352" fill="#5A6A86" font-size="18">실적 쌓여야 점수 형성</text>
+<rect x="100" y="372" width="270" height="28" rx="14" fill="#FFF1E4"/><text x="235" y="392" text-anchor="middle" fill="#C7501B" font-size="16" font-weight="800">잔고만큼만 쓰는 체크카드부터</text>
+<rect x="430" y="168" width="700" height="250" rx="20" fill="#FFFFFF" filter="url(#sh)"/>
+<text x="462" y="212" fill="#14213D" font-size="27" font-weight="800">신용점수는 이렇게 쌓인다</text>
+<line x1="462" y1="230" x2="1098" y2="230" stroke="#F26722" stroke-width="4" stroke-linecap="round"/>
+<text x="462" y="266" fill="#5A6A86" font-size="17">국내 신용거래 이력이 없으면 점수는 낮은 구간에서 출발합니다 (상대평가)</text>
+<g font-size="16" font-weight="700" fill="#14213D"><text x="462" y="306">체크카드 실적</text><text x="462" y="344">연체 없는 상환</text><text x="462" y="382">통신·공과금 납부</text></g>
+<rect x="630" y="290" width="330" height="20" rx="10" fill="#E7ECF5"/><rect x="630" y="290" width="238" height="20" rx="10" fill="#F6A24A"/>
+<rect x="630" y="328" width="330" height="20" rx="10" fill="#E7ECF5"/><rect x="630" y="328" width="304" height="20" rx="10" fill="#F26722"/>
+<rect x="630" y="366" width="330" height="20" rx="10" fill="#E7ECF5"/><rect x="630" y="366" width="196" height="20" rx="10" fill="#FFCF8A"/>
+<g font-size="16" font-weight="800" fill="#C7501B"><text x="975" y="306">연 300만 원↑</text><text x="975" y="344">5영업일 내</text><text x="975" y="382">비금융정보</text></g>
+<rect x="70" y="444" width="1060" height="112" rx="20" fill="#FFF6EC" filter="url(#sh)"/>
+<circle cx="122" cy="500" r="26" fill="url(#sun)"/><text x="122" y="510" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="800">!</text>
+<text x="168" y="488" fill="#7A2E0D" font-size="23" font-weight="800">연체 한 번이면 5년 — 단기연체는 3년, 장기연체는 5년간 기록이 남습니다</text>
+<text x="168" y="524" fill="#8A5A3B" font-size="18">체류기간이 짧거나 소득 증빙이 어려우면 체크카드로 거래실적부터 쌓으세요. 발급 기준은 은행마다 다릅니다.</text>
+<text x="70" y="598" fill="#B9C8E2" font-size="16">출처: 금융위원회·금융감독원·한국신용정보원·NICE평가정보·KCB·여신금융협회 (2026.12.27 확인)</text>
+<text x="1130" y="598" text-anchor="end" fill="#FFCF8A" font-size="16" font-weight="700">aikorea.app</text>
+</svg>
