@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+<rect width="1200" height="630" fill="#FFFEF7"/>
+<g stroke="#DCE8F7" stroke-width="1.5"><path d="M0 70H1200M0 130H1200M0 190H1200M0 250H1200M0 310H1200M0 370H1200M0 430H1200M0 490H1200M0 550H1200M0 610H1200"/></g>
+<line x1="96" y1="0" x2="96" y2="630" stroke="#F4A9B8" stroke-width="3"/>
+<g fill="#E3E7EE" stroke="#C6CEDD"><circle cx="48" cy="110" r="13"/><circle cx="48" cy="270" r="13"/><circle cx="48" cy="430" r="13"/><circle cx="48" cy="570" r="13"/></g>
+<rect x="130" y="38" width="210" height="40" rx="20" fill="#FFE873"/><text x="235" y="65" text-anchor="middle" font-size="20" font-weight="800" fill="#5B4A00">✏ 노트북LM의 학습 노트</text>
+<text x="130" y="140" font-size="44" font-weight="800" fill="#1D3A8A">세종학당 무료 한국어 수업</text>
+<text x="132" y="178" font-size="20" fill="#4B5A7A">신청 자격부터 레벨테스트·수료까지 · 2026.12.27</text>
+<path d="M140 330 C 300 250, 420 400, 560 330 S 820 250, 1040 330" fill="none" stroke="#2B5CE6" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 14"/>
+<g text-anchor="middle">
+<circle cx="210" cy="300" r="52" fill="#DBEAFE" stroke="#2B5CE6" stroke-width="3"/><text x="210" y="292" font-size="30">🖥</text><text x="210" y="322" font-size="16" font-weight="800" fill="#1D3A8A">회원가입</text>
+<circle cx="420" cy="360" r="52" fill="#FEF9C3" stroke="#EAB308" stroke-width="3"/><text x="420" y="352" font-size="30">🎯</text><text x="420" y="382" font-size="16" font-weight="800" fill="#713F12">레벨테스트</text>
+<circle cx="630" cy="300" r="52" fill="#DCFCE7" stroke="#16A34A" stroke-width="3"/><text x="630" y="292" font-size="30">📚</text><text x="630" y="322" font-size="16" font-weight="800" fill="#14532D">수업 수강</text>
+<circle cx="840" cy="360" r="52" fill="#FFE4E6" stroke="#E11D48" stroke-width="3"/><text x="840" y="352" font-size="30">📝</text><text x="840" y="382" font-size="16" font-weight="800" fill="#881337">평가·과제</text>
+<circle cx="1030" cy="300" r="52" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3"/><text x="1030" y="292" font-size="30">🏅</text><text x="1030" y="322" font-size="16" font-weight="800" fill="#4C1D95">수료증</text>
+</g>
+<g font-size="17" fill="#33415E"><text x="210" y="392" text-anchor="middle">온라인 세종학당</text><text x="420" y="452" text-anchor="middle">내 단계 찾기</text><text x="630" y="392" text-anchor="middle">입문~고급 단계</text><text x="840" y="452" text-anchor="middle">출석·성취도</text><text x="1030" y="392" text-anchor="middle">기준 충족 시 발급</text></g>
+<rect x="130" y="486" width="940" height="92" rx="16" fill="#FFF7CC" stroke="#F5D90A" stroke-width="2"/>
+<text x="160" y="524" font-size="20" font-weight="800" fill="#713F12">⭐ 핵심 정리</text>
+<text x="160" y="556" font-size="18" fill="#5B4A00">수강료 무료 · 교재는 과정별 상이 · 수료증이 비자·사회통합프로그램 요건을 자동 대체하지는 않음(미확인)</text>
+<text x="130" y="612" font-size="15" fill="#7A8699">출처: 세종학당재단 · 온라인 세종학당 · 문화체육관광부 (2026.12.27 확인)</text>
+<text x="1070" y="612" text-anchor="end" font-size="15" font-weight="700" fill="#2B5CE6">aikorea.app</text>
+</svg>
