@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect width="1200" height="675" fill="#0f1e33"/>
+  <text x="60" y="70" fill="#ffd166" font-size="40" font-weight="bold">외국인 계좌 개설 · 해외송금 핵심 수치</text>
+  <text x="60" y="112" fill="#cfe3f5" font-size="22">햇님 분석 · 2026-12-28 · AI Korea 은행·금융</text>
+  <g>
+    <rect x="60" y="150" width="330" height="210" rx="16" fill="#173656"/>
+    <text x="90" y="200" fill="#ffffff" font-size="26" font-weight="bold">한도제한계좌</text>
+    <text x="90" y="255" fill="#ffd166" font-size="44" font-weight="bold">하루 30만 원</text>
+    <text x="90" y="300" fill="#cfe3f5" font-size="20">출금·이체 한도 (일반적)</text>
+    <text x="90" y="332" fill="#cfe3f5" font-size="20">재직·소득 증빙 시 해제</text>
+  </g>
+  <g>
+    <rect x="435" y="150" width="330" height="210" rx="16" fill="#173656"/>
+    <text x="465" y="200" fill="#ffffff" font-size="26" font-weight="bold">해외송금 신고 면제</text>
+    <text x="465" y="255" fill="#ffd166" font-size="44" font-weight="bold">연 10만 달러</text>
+    <text x="465" y="300" fill="#cfe3f5" font-size="20">증빙 없는 지급 기준</text>
+    <text x="465" y="332" fill="#cfe3f5" font-size="20">거래외국환은행 지정 권장</text>
+  </g>
+  <g>
+    <rect x="810" y="150" width="330" height="210" rx="16" fill="#173656"/>
+    <text x="840" y="200" fill="#ffffff" font-size="26" font-weight="bold">소액송금업</text>
+    <text x="840" y="255" fill="#ffd166" font-size="44" font-weight="bold">건당 5천 달러</text>
+    <text x="840" y="300" fill="#cfe3f5" font-size="20">연간 5만 달러 한도</text>
+    <text x="840" y="332" fill="#cfe3f5" font-size="20">등록 업체 여부 확인</text>
+  </g>
+  <text x="60" y="430" fill="#ffffff" font-size="26" font-weight="bold">계좌 개설 준비물 체크</text>
+  <g font-size="21" fill="#0f1e33">
+    <rect x="60" y="455" width="255" height="62" rx="31" fill="#ffd166"/><text x="88" y="495">외국인등록증</text>
+    <rect x="335" y="455" width="255" height="62" rx="31" fill="#8ecae6"/><text x="382" y="495">여권</text>
+    <rect x="610" y="455" width="255" height="62" rx="31" fill="#ffd166"/><text x="642" y="495">재직·소득 증빙</text>
+    <rect x="885" y="455" width="255" height="62" rx="31" fill="#8ecae6"/><text x="922" y="495">국내 연락처</text>
+  </g>
+  <rect x="60" y="555" width="1080" height="70" rx="14" fill="#ffffff"/>
+  <text x="90" y="600" fill="#0f1e33" font-size="23">송금 전 비교: 환율 + 송금수수료 + 중개·수취 수수료 = 실제 수령액</text>
+</svg>
