@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="근로계약서 퀘스트 HUD 인포그래픽">
+  <rect width="1200" height="675" fill="#101a2c"/>
+  <rect x="24" y="24" width="1152" height="627" rx="22" fill="#17263d" stroke="#48e0c1" stroke-width="3"/>
+  <text x="56" y="78" fill="#48e0c1" font-size="20" font-family="sans-serif">취업·근로 / QUEST 01</text>
+  <text x="56" y="128" fill="#ffffff" font-size="34" font-weight="700" font-family="sans-serif">근로계약서 서명 전 체크</text>
+  <rect x="56" y="158" width="1088" height="125" rx="16" fill="#203752"/>
+  <text x="82" y="198" fill="#ffd166" font-size="22" font-weight="700" font-family="sans-serif">수습 감액 조건</text>
+  <text x="82" y="236" fill="#ffffff" font-size="20" font-family="sans-serif">1년 이상 계약 · 수습 시작일부터 3개월 이내</text>
+  <text x="82" y="266" fill="#ffffff" font-size="20" font-family="sans-serif">단순노무 직종 제외 · 최저임금의 90%까지</text>
+  <rect x="56" y="306" width="520" height="206" rx="16" fill="#203752"/>
+  <text x="82" y="348" fill="#48e0c1" font-size="22" font-weight="700" font-family="sans-serif">계약서 필수 확인</text>
+  <text x="82" y="389" fill="#ffffff" font-size="19" font-family="sans-serif">임금 · 계산 · 지급일</text>
+  <text x="82" y="425" fill="#ffffff" font-size="19" font-family="sans-serif">근로시간 · 휴일 · 연차</text>
+  <text x="82" y="461" fill="#ffffff" font-size="19" font-family="sans-serif">장소 · 업무 · 계약기간</text>
+  <text x="82" y="497" fill="#ffffff" font-size="19" font-family="sans-serif">수습 날짜와 임금 구분</text>
+  <rect x="600" y="306" width="544" height="206" rx="16" fill="#203752"/>
+  <text x="626" y="348" fill="#ffd166" font-size="22" font-weight="700" font-family="sans-serif">서명 전 보상 체크</text>
+  <text x="626" y="389" fill="#ffffff" font-size="19" font-family="sans-serif">□ 구두 안내와 서면 대조</text>
+  <text x="626" y="425" fill="#ffffff" font-size="19" font-family="sans-serif">□ 빈칸·모호한 조건 확인</text>
+  <text x="626" y="461" fill="#ffffff" font-size="19" font-family="sans-serif">□ 서명본 교부·보관</text>
+  <text x="626" y="497" fill="#ffffff" font-size="19" font-family="sans-serif">□ 애매하면 1350 문의</text>
+  <rect x="56" y="538" width="1088" height="76" rx="14" fill="#103c44"/>
+  <text x="82" y="586" fill="#48e0c1" font-size="22" font-weight="700" font-family="sans-serif">CLEAR 조건: 조건을 읽고, 확인하고, 내 사본을 확보!</text>
+</svg>
