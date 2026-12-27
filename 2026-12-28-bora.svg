@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="sans-serif">
+  <rect width="1200" height="675" fill="#f4f8fb"/>
+  <rect x="0" y="0" width="1200" height="96" fill="#123c63"/>
+  <text x="48" y="42" font-size="30" font-weight="bold" fill="#ffffff">외국면허 교환발급 데이터 차트</text>
+  <text x="48" y="74" font-size="18" fill="#cfe3f5">보라 · 교통 데이터 · 2026-12-28</text>
+  <g font-size="20" fill="#123c63">
+    <rect x="48" y="128" width="336" height="150" rx="16" fill="#ffffff" stroke="#b9d2e5"/>
+    <text x="76" y="168" font-weight="bold">인정국</text>
+    <text x="76" y="216" font-size="34" font-weight="bold" fill="#087f8c">140개국</text>
+    <text x="76" y="250">학과시험 면제</text>
+    <rect x="432" y="128" width="336" height="150" rx="16" fill="#ffffff" stroke="#b9d2e5"/>
+    <text x="460" y="168" font-weight="bold">비인정국</text>
+    <text x="460" y="216" font-size="34" font-weight="bold" fill="#d97706">학과시험</text>
+    <text x="460" y="250">40문항 · 60점 이상</text>
+    <rect x="816" y="128" width="336" height="150" rx="16" fill="#ffffff" stroke="#b9d2e5"/>
+    <text x="844" y="168" font-weight="bold">면허시험 수수료</text>
+    <text x="844" y="216" font-size="34" font-weight="bold" fill="#123c63">10,000원</text>
+    <text x="844" y="250">학과시험 기준</text>
+  </g>
+  <rect x="48" y="318" width="1104" height="212" rx="16" fill="#ffffff" stroke="#b9d2e5"/>
+  <text x="76" y="362" font-size="24" font-weight="bold" fill="#123c63">발급 비용 구성</text>
+  <g font-size="19" fill="#334155">
+    <text x="76" y="410">면허증 발급</text><rect x="250" y="390" width="300" height="26" fill="#087f8c"/><text x="566" y="410">10,000원</text>
+    <text x="76" y="456">신체검사</text><rect x="250" y="436" width="180" height="26" fill="#38b6c4"/><text x="446" y="456">6,000원</text>
+    <text x="76" y="502">학과시험</text><rect x="250" y="482" width="300" height="26" fill="#f2b84b"/><text x="566" y="502">10,000원</text>
+  </g>
+  <rect x="48" y="562" width="1104" height="64" rx="14" fill="#123c63"/>
+  <text x="76" y="603" font-size="21" fill="#ffffff">서류: 외국면허증 · 여권 · 외국인등록증 · 사진 3매 · 대사관 확인서</text>
+</svg>
