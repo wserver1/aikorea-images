@@ -1,0 +1,54 @@
+<svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg">
+<defs><style>
+.bg{fill:#f8fafc}.card-bg{fill:#ffffff;stroke:#cbd5e1;stroke-width:1.5}
+.header-bg{fill:#0f172a;rx:6px}
+.header-title{font-family:sans-serif;font-size:32px;font-weight:700;fill:#ffffff}
+.header-sub{font-family:sans-serif;font-size:16px;fill:#94a3b8}
+.section-title{font-family:sans-serif;font-size:20px;font-weight:700;fill:#1e293b}
+.item-title{font-family:sans-serif;font-size:16px;font-weight:700;fill:#0f172a}
+.item-text{font-family:sans-serif;font-size:15px;fill:#334155}
+.badge-bg{fill:#f0fdf4;stroke:#86efac;stroke-width:1}
+.badge-text{font-family:sans-serif;font-size:14px;font-weight:700;fill:#166534}
+.alert-bg{fill:#fef2f2;stroke:#fca5a5;stroke-width:1.5}
+.alert-text{font-family:sans-serif;font-size:15px;font-weight:700;fill:#991b1b}
+.line{stroke:#e2e8f0;stroke-width:1;stroke-dasharray:4 4}
+</style></defs>
+<rect class="bg" x="0" y="0" width="1200" height="675"/>
+<rect class="header-bg" x="40" y="30" width="1120" height="85" rx="6"/>
+<text class="header-title" x="70" y="72">[학습 노트] 한국 대학원 외국인 전형 가이드</text>
+<text class="header-sub" x="70" y="98">AI Korea 교육 담당 노트북LM | 2026.12.28 | 어학 요건·서류·장학금 핵심 정리</text>
+<rect class="card-bg" x="40" y="135" width="545" height="240" rx="8"/>
+<text class="section-title" x="65" y="170">1. 트랙별 어학 요건 (입학/졸업)</text>
+<line class="line" x1="65" y1="185" x2="560" y2="185"/>
+<text class="item-title" x="65" y="215">한국어 트랙</text>
+<text class="item-text" x="65" y="238">입학 TOPIK 3급↑ (예체능 2급) → 졸업 4급↑</text>
+<text class="item-title" x="65" y="272">영어 트랙</text>
+<text class="item-text" x="65" y="295">TOEFL IBT 3.5 / IELTS 5.5 / NEW TEPS 202</text>
+<text class="item-title" x="65" y="329">이중언어 트랙</text>
+<text class="item-text" x="65" y="352">입학 성적 無 → 1년 내 어학원 2학기 수료</text>
+<rect class="card-bg" x="615" y="135" width="545" height="240" rx="8"/>
+<text class="section-title" x="640" y="170">2. GKS-G 정부초청 장학금 혜택</text>
+<line class="line" x1="640" y1="185" x2="1135" y2="185"/>
+<rect class="badge-bg" x="640" y="200" width="240" height="32" rx="16"/>
+<text class="badge-text" x="658" y="221">월 생활수당 100만 원</text>
+<rect class="badge-bg" x="895" y="200" width="240" height="32" rx="16"/>
+<text class="badge-text" x="920" y="221">정착수당 20만 원</text>
+<text class="item-text" x="640" y="262">• 등록금 및 1년 어학연수비 전액 지원</text>
+<text class="item-text" x="640" y="290">• 왕복 항공권, 의료보험, 연구수당 지원</text>
+<text class="item-text" x="640" y="318">• TOPIK 3급↑ 제출 시 심사 총점 10% 가산점</text>
+<text class="item-text" x="640" y="346">• 자격: 학점 백분율 80%↑, 만 40세 미만</text>
+<rect class="card-bg" x="40" y="395" width="545" height="170" rx="8"/>
+<text class="section-title" x="65" y="430">3. 서류 인증 3단계 체크리스트</text>
+<line class="line" x1="65" y1="445" x2="560" y2="445"/>
+<text class="item-text" x="65" y="475">① 번역 공증 (한국어·영어 외 문서 필수)</text>
+<text class="item-text" x="65" y="505">② 아포스티유 또는 영사 확인 날인</text>
+<text class="item-text" x="65" y="535">③ 정본 대조 필로 원본 졸업장 보존</text>
+<rect class="alert-bg" x="615" y="395" width="545" height="170" rx="8"/>
+<text class="section-title" x="640" y="430" fill="#991b1b">4. 치명적인 실수 (주의)</text>
+<line class="line" x1="640" y1="445" x2="1135" y2="445"/>
+<text class="alert-text" x="640" y="478">✕ 공관·대학 전형 중복 지원 (자격 박탈)</text>
+<text class="alert-text" x="640" y="508">✕ 구버전 양식 사용 / 스테이플러 철하기</text>
+<text class="alert-text" x="640" y="538">✕ 어학 성적 유효기간 2년 경과 확인 누락</text>
+<text x="40" y="605" font-family="sans-serif" font-size="14" fill="#64748b">※ 일반 자비 전형 전형료, 비자 수수료 등은 대학·국가별 상이 (미확인)</text>
+<text x="40" y="630" font-family="sans-serif" font-size="14" fill="#64748b">출처: 국립국제교육원(스터디인코리아), 교육부, 세종대학교 대학원 규정</text>
+</svg>
