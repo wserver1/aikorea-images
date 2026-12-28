@@ -1,1 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630"><rect width="1200" height="630" fill="#eaf2f8"/><circle cx="980" cy="105" r="72" fill="#f7c59f" opacity=".75"/><path d="M0 470 C180 390 300 520 470 445 C650 365 780 505 960 435 C1060 397 1130 425 1200 405 L1200 630 L0 630 Z" fill="#b9d3e6" opacity=".8"/><path d="M80 455 C300 340 455 500 640 385 C790 292 910 350 1120 255" fill="none" stroke="#7a5c48" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 18"/><g font-family="serif" fill="#243447"><text x="70" y="105" font-size="58" font-weight="700">겨울 안동 하루</text><text x="74" y="155" font-size="27" fill="#5b6b7c">하회마을에서 월영교, 구시장까지</text></g><g font-family="sans-serif" text-anchor="middle"><circle cx="215" cy="405" r="58" fill="#fff7e8" stroke="#c98f5f" stroke-width="4"/><text x="215" y="398" font-size="27" font-weight="700" fill="#6b4a2f">하회마을</text><text x="215" y="430" font-size="19" fill="#7a6a5c">오전</text><circle cx="600" cy="400" r="58" fill="#eef7f2" stroke="#6fa287" stroke-width="4"/><text x="600" y="398" font-size="27" font-weight="700" fill="#35624a">안동 구시장</text><text x="600" y="430" font-size="19" fill="#61766a">점심</text><circle cx="965" cy="300" r="58" fill="#f3edfb" stroke="#8a72b8" stroke-width="4"/><text x="965" y="298" font-size="27" font-weight="700" fill="#57417d">월영교</text><text x="965" y="330" font-size="19" fill="#71648c">해 질 무렵</text></g><text x="70" y="570" font-family="sans-serif" font-size="24" fill="#52677a">겨울엔 따뜻한 옷, 짧은 해, 막차 시간을 먼저 확인하세요</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dce5f2"/><stop offset="1" stop-color="#fff3e3"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#sky)"/>
+<path d="M0 290Q200 70 400 270Q620 100 800 265Q1000 90 1200 260V630H0Z" fill="#879eae" opacity=".25"/>
+<path d="M0 350Q230 180 450 350T900 350T1300 330V630H0Z" fill="#a9bdb5" opacity=".3"/>
+<path d="M-30 460Q260 300 560 470T1230 430" fill="none" stroke="#91becf" stroke-width="95" opacity=".45"/>
+<g fill="#fffaf3" opacity=".85">
+<circle cx="200" cy="310" r="128"/><circle cx="600" cy="310" r="128"/><circle cx="1000" cy="310" r="128"/>
+</g>
+<g stroke="#81949a" stroke-width="4" fill="none" stroke-dasharray="10 10">
+<path d="M335 310H465M735 310H865"/>
+</g>
+<g fill="#81949a"><path d="M465 310l-18-12v24zM865 310l-18-12v24z"/></g>
+<g transform="translate(200 300)">
+<rect x="-78" y="-5" width="156" height="73" fill="#d8bd99"/>
+<path d="M-100 0Q-45-10 0-76Q45-10 100 0Z" fill="#677583"/>
+<path d="M-83-9Q0-22 83-9" stroke="#fefdf7" stroke-width="10" fill="none"/>
+<rect x="-18" y="24" width="36" height="44" fill="#765a49"/>
+<path d="M-112 72H112" stroke="#fff" stroke-width="13"/>
+</g>
+<g transform="translate(600 308)">
+<circle cx="53" cy="-73" r="27" fill="#e8cb87"/>
+<path d="M-108 35Q0-20 108 35" fill="none" stroke="#97775c" stroke-width="12"/>
+<path d="M-108 18Q0-37 108 18M-88 10V30M-44-3V18M0-24V12M44-3V18M88 10V30" fill="none" stroke="#97775c" stroke-width="4"/>
+<path d="M-100 52H100M-70 66H70" stroke="#9dc7d8" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(1000 310)">
+<rect x="-85" y="-40" width="170" height="112" rx="5" fill="#dcbda4"/>
+<path d="M-100-45H100L82-7H-82Z" fill="#cc8690"/>
+<path d="M-60-45L-49-7M-20-45L-16-7M20-45L16-7M60-45L49-7" stroke="#fff5df" stroke-width="13"/>
+<rect x="-57" y="10" width="114" height="46" rx="5" fill="#f8e3a8"/>
+<path d="M-29-60Q-44-79-29-93M0-60Q-15-79 0-93M29-60Q14-79 29-93" fill="none" stroke="#c4a9a3" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g font-family="sans-serif" text-anchor="middle" fill="#405762">
+<text x="600" y="88" font-size="48" font-weight="bold">겨울 안동 하루</text>
+<text x="600" y="130" font-size="23">고택의 고요에서 달빛과 시장의 온기까지</text>
+<g font-size="29" font-weight="bold">
+<text x="200" y="488">하회마을</text>
+<text x="600" y="488">월영교</text>
+<text x="1000" y="488">안동 구시장</text>
+</g>
+<g font-size="21">
+<text x="200" y="525">10:00 · 전통 고택</text>
+<text x="600" y="525">14:30 · 강변 산책</text>
+<text x="1000" y="525">16:30 · 따뜻한 찜닭</text>
+</g>
+<text x="600" y="597" font-size="18">AI Korea · 무지개의 여행 이야기</text>
+</g>
+</svg>
