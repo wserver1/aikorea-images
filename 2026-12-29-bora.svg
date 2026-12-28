@@ -1,20 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <rect width="1200" height="630" fill="#0f172a"/>
-  <text x="60" y="82" font-family="sans-serif" font-size="44" font-weight="700" fill="#f8fafc">서울 택시 요금 한눈에</text>
-  <text x="60" y="128" font-family="sans-serif" font-size="24" fill="#cbd5e1">중형택시 기준 · 카드/현금 결제 전 미터기 확인</text>
-  <rect x="60" y="175" width="330" height="210" rx="24" fill="#1e293b"/>
-  <text x="92" y="235" font-family="sans-serif" font-size="27" fill="#93c5fd">기본요금</text>
-  <text x="92" y="310" font-family="sans-serif" font-size="58" font-weight="700" fill="#ffffff">4,800원</text>
-  <text x="92" y="355" font-family="sans-serif" font-size="23" fill="#cbd5e1">1.6km까지</text>
-  <rect x="435" y="175" width="330" height="210" rx="24" fill="#1e293b"/>
-  <text x="467" y="235" font-family="sans-serif" font-size="27" fill="#93c5fd">거리·시간 병산</text>
-  <text x="467" y="300" font-family="sans-serif" font-size="40" font-weight="700" fill="#ffffff">131m / 30초</text>
-  <text x="467" y="355" font-family="sans-serif" font-size="23" fill="#cbd5e1">각 100원 추가</text>
-  <rect x="810" y="175" width="330" height="210" rx="24" fill="#7f1d1d"/>
-  <text x="842" y="235" font-family="sans-serif" font-size="27" fill="#fecaca">심야 할증</text>
-  <text x="842" y="310" font-family="sans-serif" font-size="58" font-weight="700" fill="#ffffff">20~40%</text>
-  <text x="842" y="355" font-family="sans-serif" font-size="23" fill="#fee2e2">23시~04시 구간별</text>
-  <rect x="60" y="435" width="1080" height="120" rx="24" fill="#facc15"/>
-  <text x="92" y="490" font-family="sans-serif" font-size="31" font-weight="700" fill="#111827">호출 전 예상요금 확인 · 승차 후 미터기 확인</text>
-  <text x="92" y="532" font-family="sans-serif" font-size="24" fill="#374151">승차거부·부당요금 신고: 다산콜센터 120 / 02-120</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">서울 중형택시 시간대별 기본요금 비교</title>
+<desc id="desc">기본거리 1.6킬로미터. 주간 4800원, 심야 20퍼센트 할증 5800원, 심야 40퍼센트 할증 6700원.</desc>
+<rect width="1200" height="630" fill="#101c30"/>
+<g font-family="sans-serif" fill="#fff">
+<text x="60" y="78" font-size="38" font-weight="700">서울 중형택시, 밤에는 얼마?</text>
+<text x="60" y="122" font-size="23" fill="#b9c9df">시간대별 기본요금 비교 · 기본거리 모두 1.6km</text>
+<g font-size="24">
+<text x="60" y="219">04:00~22:00</text>
+<text x="60" y="329">22:00~23:00</text>
+<text x="60" y="360" font-size="19" fill="#b9c9df">02:00~04:00</text>
+<text x="60" y="439">23:00~02:00</text>
+</g>
+<rect x="290" y="170" width="480" height="70" rx="8" fill="#4a9ff5"/>
+<rect x="290" y="280" width="580" height="70" rx="8" fill="#27c2b0"/>
+<rect x="290" y="390" width="670" height="70" rx="8" fill="#f3ac50"/>
+<g font-size="29" font-weight="700">
+<text x="790" y="215">4,800원</text>
+<text x="890" y="325">5,800원</text>
+<text x="980" y="435">6,700원</text>
+</g>
+<text x="60" y="522" font-size="23">심야 할증 20~40% · 시계외 20% · 중복 최대 60%</text>
+<text x="60" y="565" font-size="19" fill="#b9c9df">자료: 서울특별시 택시 요금표 · 2026-12-29 확인</text>
+<text x="60" y="596" font-size="18" fill="#b9c9df">모범·대형·고급택시 및 다른 지역에는 별도 요금체계 적용</text>
+</g>
 </svg>
