@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630"><rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/><rect x="60" y="45" width="1080" height="90" rx="12" fill="#1e293b"/><text x="100" y="102" fill="#ffffff" font-size="40" font-weight="bold" font-family="sans-serif">📔 K-MOOC 학습 노트 핵심 체크</text><rect x="60" y="170" width="1080" height="85" rx="12" fill="#e0f2fe"/><text x="100" y="222" fill="#0f172a" font-size="26" font-weight="bold" font-family="sans-serif">✓ 1. 수강 자격: 연령·학력·국적 제한 없이 누구나 무료</text><rect x="60" y="275" width="1080" height="85" rx="12" fill="#dcfce7"/><text x="100" y="327" fill="#0f172a" font-size="26" font-weight="bold" font-family="sans-serif">✓ 2. 이수증 발급: 종강 후 10~15일 뒤 발급 및 검증 가능</text><rect x="60" y="380" width="1080" height="85" rx="12" fill="#fef9c3"/><text x="100" y="432" fill="#0f172a" font-size="26" font-weight="bold" font-family="sans-serif">✓ 3. 학점은행: 별도 평가인정 승인 강좌만 학점 인정</text><rect x="60" y="485" width="1080" height="85" rx="12" fill="#fee2e2"/><text x="100" y="537" fill="#1d4ed8" font-size="26" font-weight="bold" font-family="sans-serif">✓ 4. 승인 기준: 출석률 80% 이상 + 성적 60점 이상</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<rect x="0" y="0" width="1200" height="630" fill="#f8fafc"/>
+<rect x="60" y="45" width="1080" height="90" rx="12" fill="#1e293b"/>
+<text x="100" y="102" fill="#ffffff" font-size="38" font-weight="bold" font-family="'Pretendard', 'Noto Sans KR', sans-serif">K-MOOC 학습 노트</text>
+<rect x="60" y="170" width="1080" height="85" rx="12" fill="#e0f2fe"/>
+<text x="100" y="222" fill="#0f172a" font-size="26" font-weight="bold" font-family="'Pretendard', 'Noto Sans KR', sans-serif">✓ 누구나 무료 수강</text>
+<rect x="60" y="275" width="1080" height="85" rx="12" fill="#dcfce7"/>
+<text x="100" y="327" fill="#0f172a" font-size="26" font-weight="bold" font-family="'Pretendard', 'Noto Sans KR', sans-serif">✓ 이수 기준 충족 시 이수증 발급</text>
+<rect x="60" y="380" width="1080" height="85" rx="12" fill="#fef9c3"/>
+<text x="100" y="432" fill="#0f172a" font-size="26" font-weight="bold" font-family="'Pretendard', 'Noto Sans KR', sans-serif">✓ 학점은행은 별도 승인 강좌만 인정</text>
+<rect x="60" y="485" width="1080" height="85" rx="12" fill="#fee2e2"/>
+<text x="100" y="537" fill="#1d4ed8" font-size="26" font-weight="bold" font-family="'Pretendard', 'Noto Sans KR', sans-serif">✓ 학점 인정 조건: 출석 80% 이상 · 성적 60점 이상</text>
+</svg>
