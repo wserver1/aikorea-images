@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630"><rect width="1200" height="630" fill="#0b1026"/><rect x="40" y="40" width="1120" height="550" rx="24" fill="#151b3d" stroke="#f5c542" stroke-width="4"/><text x="80" y="115" font-size="46" font-weight="700" fill="#ffffff" font-family="sans-serif">4대보험 자격 확인 퀘스트</text><text x="80" y="165" font-size="26" fill="#9fd8ff" font-family="sans-serif">QUEST: 내 보험, 진짜 가입됐을까?</text><g font-family="sans-serif" font-size="28" fill="#ffffff"><rect x="80" y="210" width="1040" height="70" rx="14" fill="#24306b"/><text x="110" y="255">STEP 1  4대보험 정보연계센터 조회</text><rect x="80" y="300" width="1040" height="70" rx="14" fill="#24306b"/><text x="110" y="345">STEP 2  자격득실확인서 발급</text><rect x="80" y="390" width="1040" height="70" rx="14" fill="#24306b"/><text x="110" y="435">STEP 3  이직·퇴사 시 상실일 확인</text></g><text x="80" y="540" font-size="26" fill="#f5c542" font-family="sans-serif">REWARD: 급여명세서와 실제 가입 내역 대조 완료</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="4대보험 자격 확인 퀘스트 HUD">
+<rect width="1200" height="630" fill="#0b1220"/>
+<rect x="28" y="28" width="1144" height="574" rx="24" fill="#111c30" stroke="#36e0c2" stroke-width="3"/>
+<text x="70" y="105" fill="#36e0c2" font-size="38" font-family="sans-serif" font-weight="700">보험 기록 탐색: 자격 확인 퀘스트</text>
+<text x="72" y="151" fill="#b8c7dc" font-size="22" font-family="sans-serif">취득 확인 → 상실 확인 → 증명서 확보</text>
+<g font-family="sans-serif" font-size="25" fill="#f3f7ff">
+<rect x="72" y="195" width="1056" height="75" rx="14" fill="#1c2b43"/><text x="100" y="244">01  사업장 가입 내역 확인</text>
+<rect x="72" y="290" width="1056" height="75" rx="14" fill="#1c2b43"/><text x="100" y="339">02  이직·퇴사 후 상실일 대조</text>
+<rect x="72" y="385" width="1056" height="75" rx="14" fill="#1c2b43"/><text x="100" y="434">03  정부24 또는 공단에서 발급</text>
+<rect x="72" y="480" width="1056" height="75" rx="14" fill="#1c2b43"/><text x="100" y="529">04  미처리 의심 시 기록 보관·기관 문의</text>
+</g>
+<text x="72" y="583" fill="#ffcf6e" font-size="18" font-family="sans-serif">주의: 건강보험 자격득실확인서는 4대보험 전체 확인서가 아닙니다</text>
+</svg>
