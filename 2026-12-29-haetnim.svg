@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f2a3d"/>
+  <text x="60" y="85" font-family="sans-serif" font-size="40" font-weight="700" fill="#ffffff">F-5 영주권, 자격 체크리스트</text>
+  <text x="60" y="130" font-family="sans-serif" font-size="22" fill="#9fd3e8">2025년 GNI 4,999만원 · 일반 기준 소득 2배 = 9,998만원</text>
+  <g font-family="sans-serif">
+    <rect x="60" y="180" width="330" height="300" rx="18" fill="#16405c"/>
+    <text x="90" y="245" font-size="28" font-weight="700" fill="#ffd166">체류기간</text>
+    <text x="90" y="335" font-size="72" font-weight="700" fill="#ffffff">5년</text>
+    <text x="90" y="395" font-size="21" fill="#cfe8f3">합법 체류 계속</text>
+    <text x="90" y="435" font-size="21" fill="#cfe8f3">유형별 예외 확인</text>
+    <rect x="435" y="180" width="330" height="300" rx="18" fill="#16405c"/>
+    <text x="465" y="245" font-size="28" font-weight="700" fill="#ffd166">소득</text>
+    <text x="465" y="335" font-size="58" font-weight="700" fill="#ffffff">2배</text>
+    <text x="465" y="395" font-size="21" fill="#cfe8f3">GNI 기준 · 9,998만원</text>
+    <text x="465" y="435" font-size="21" fill="#cfe8f3">유형별 1배 예외</text>
+    <rect x="810" y="180" width="330" height="300" rx="18" fill="#16405c"/>
+    <text x="840" y="245" font-size="28" font-weight="700" fill="#ffd166">한국어</text>
+    <text x="840" y="335" font-size="52" font-weight="700" fill="#ffffff">KIIP 5단계</text>
+    <text x="840" y="395" font-size="21" fill="#cfe8f3">또는 TOPIK 5급</text>
+    <text x="840" y="435" font-size="21" fill="#cfe8f3">유형별 면제 확인</text>
+  </g>
+  <text x="60" y="555" font-family="sans-serif" font-size="22" fill="#ffffff">신청 수수료 200,000원 · 영주증 재발급 35,000원</text>
+  <text x="60" y="595" font-family="sans-serif" font-size="18" fill="#9fd3e8">출처: 출입국·외국인정책 안내 · 유형별 요건은 사전 확인</text>
+</svg>
