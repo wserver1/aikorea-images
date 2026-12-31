@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#e9edf5"/>
+<circle cx="635" cy="100" r="65" fill="#efb6a5" opacity=".7"/>
+<path d="M0 350 Q150 240 290 320 Q470 80 650 275 L800 220 V450 H0Z" fill="#9fb7b3" opacity=".7"/>
+<path d="M110 320 L600 155" stroke="#667f88" stroke-width="3"/>
+<rect x="350" y="225" width="65" height="42" rx="8" fill="#e6aa96"/>
+<g fill="#c28579"><circle cx="110" cy="320" r="10"/><circle cx="600" cy="155" r="10"/></g>
+<g fill="#414c59" text-anchor="middle"><text x="400" y="60" font-size="34">앞산에서 만나는 겨울빛</text><text x="150" y="365" font-size="20">앞산공원 410-1번</text><text x="390" y="195" font-size="22">왕복 14,000원</text><text x="600" y="130" font-size="22">전망대 무료</text><text x="400" y="420" font-size="20">강풍·결빙·마지막 하행 확인</text></g>
+</svg>
