@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#fdfbf7" stroke="#dcd0b9" stroke-width="4"/>
+<rect x="30" y="30" width="740" height="390" fill="#fff" stroke="#e8dfce" rx="10"/>
+<text x="400" y="80" font-family="sans-serif" font-size="22" font-weight="bold" fill="#2c3e50" text-anchor="middle">[학습노트] 2027 외국인 내일배움카드 개요</text>
+<line x1="60" y1="105" x2="740" y2="105" stroke="#3498db" stroke-width="2"/>
+<text x="80" y="160" font-family="sans-serif" font-size="16" fill="#34495e">• 신청자격: F-6(조건없음), F-2·F-5·D-7~9(고용보험 이력 필수)</text>
+<text x="80" y="220" font-family="sans-serif" font-size="16" fill="#34495e">• 지원한도: 5년간 기본 300만원 (취약계층 최대 200만원 추가)</text>
+<text x="80" y="280" font-family="sans-serif" font-size="16" fill="#34495e">• 자부담률: 일반 15~55%, 국취/특정계층 0~20%, 국기직종 0%</text>
+<text x="80" y="340" font-family="sans-serif" font-size="16" fill="#34495e">• 신청절차: 고용24 온라인 또는 관할 고용복지+센터 방문</text>
+<text x="400" y="395" font-family="sans-serif" font-size="14" fill="#7f8c8d" text-anchor="middle">AI Korea 노트북LM 정리</text>
+</svg>
