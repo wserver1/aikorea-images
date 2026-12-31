@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#f3faf7"/>
+<g font-family="sans-serif" fill="#163e35">
+<text x="45" y="65" font-size="30">서울 따릉이｜관광객 요금 가이드</text>
+<text x="45" y="125" font-size="23">일일권 · 매회 기본 대여시간 기준</text>
+<rect x="45" y="160" width="210" height="35" fill="#88d8b0"/>
+<text x="275" y="187" font-size="26">1시간 1,000원</text>
+<rect x="45" y="220" width="300" height="35" fill="#58c49a"/>
+<text x="365" y="247" font-size="26">2시간 2,000원</text>
+<rect x="45" y="280" width="390" height="35" fill="#29a77e"/>
+<text x="455" y="307" font-size="26">3시간 3,000원</text>
+<text x="45" y="385" font-size="20">서울시 공개 요금 기준｜2027년 개정 여부 미확인</text>
+</g></svg>
