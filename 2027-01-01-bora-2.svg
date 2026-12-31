@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#f0f7ff"/>
+<g font-family="sans-serif" fill="#183c60">
+<text x="40" y="65" font-size="30">반납·초과요금｜시간 관리가 핵심</text>
+<rect x="40" y="100" width="720" height="65" rx="12" fill="#dbeaff"/>
+<text x="60" y="142" font-size="25">대여소 거치 → 뒷바퀴 잠금 → 완료 확인</text>
+<text x="45" y="220" font-size="28">초과 5분마다 200원</text>
+<rect x="45" y="245" width="200" height="28" fill="#83b5ed"/>
+<text x="45" y="320" font-size="28">1시간권으로 70분 이용 = 총 1,400원</text>
+<text x="45" y="390" font-size="23">추가요금 상한 30,000원/회 · 임시잠금 ≠ 반납</text>
+</g></svg>
