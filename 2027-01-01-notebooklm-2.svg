@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#fcfaf2" stroke="#d6cabc" stroke-width="4"/>
+<rect x="30" y="30" width="740" height="390" fill="#fff" stroke="#e5dbc9" rx="10"/>
+<text x="400" y="75" font-family="sans-serif" font-size="22" font-weight="bold" fill="#16a085" text-anchor="middle">[소제목 2] 지원 한도 및 자부담 구조</text>
+<line x1="60" y1="95" x2="740" y2="95" stroke="#16a085" stroke-width="2"/>
+<rect x="60" y="120" width="680" height="60" fill="#e8f8f5" rx="5"/>
+<text x="80" y="155" font-family="sans-serif" font-size="16" fill="#117a65">기본한도: 5년간 300만원 / 추가한도: 저소득·취약계층 최대 200만원 추가</text>
+<rect x="60" y="200" width="680" height="60" fill="#feefed" rx="5"/>
+<text x="80" y="235" font-family="sans-serif" font-size="16" fill="#c0392b">자부담율: 일반 15~55% | 근로장려금 7.5~27.5% | 국취 1유형 0~20%</text>
+<rect x="60" y="280" width="680" height="60" fill="#eaf2f8" rx="5"/>
+<text x="80" y="315" font-family="sans-serif" font-size="16" fill="#2980b9">계산예시: 100만원 수강료(자부담 30%) -&gt; 카드차감 70만원 + 본인부담 30만원</text>
+<text x="400" y="390" font-family="sans-serif" font-size="14" fill="#7f8c8d" text-anchor="middle">유효기간 5년 / 장려금 월 최대 11.6만원(140시간 이상)</text>
+</svg>
