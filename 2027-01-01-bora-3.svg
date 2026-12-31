@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#fff9ee"/>
+<g font-family="sans-serif" fill="#59401b">
+<text x="40" y="65" font-size="30">분실·고장·반납 오류 대응</text>
+<rect x="40" y="100" width="720" height="85" rx="14" fill="#ffe2a8"/>
+<text x="65" y="155" font-size="38">운영센터 1599-0120</text>
+<text x="45" y="245" font-size="25">신고 준비: 자전거 번호·위치·발생 시각</text>
+<text x="45" y="310" font-size="25">고장: 운행 중단 → 앱 신고·센터 문의</text>
+<text x="45" y="380" font-size="23">미반납 기준은 공식 문서 간 차이 → 즉시 문의</text>
+</g></svg>
