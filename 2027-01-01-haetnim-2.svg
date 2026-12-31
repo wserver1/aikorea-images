@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#f4f7fb"/>
+<rect x="0" y="0" width="800" height="90" fill="#1f3a5f"/>
+<text x="40" y="57" font-size="30" fill="#ffffff" font-weight="bold">미가입 과태료: 자가용 기준</text>
+<rect x="40" y="130" width="340" height="120" rx="8" fill="#dbe7f5"/>
+<text x="60" y="175" font-size="21" fill="#1f3a5f">10일 이내</text>
+<text x="60" y="215" font-size="30" fill="#1f3a5f" font-weight="bold">15,000원</text>
+<rect x="420" y="130" width="340" height="120" rx="8" fill="#f5dede"/>
+<text x="440" y="175" font-size="21" fill="#7a2323">10일 초과, 1일마다</text>
+<text x="440" y="215" font-size="30" fill="#7a2323" font-weight="bold">+6,000원</text>
+<rect x="40" y="285" width="720" height="110" rx="8" fill="#ffffff" stroke="#c9d6e6"/>
+<text x="60" y="330" font-size="22" fill="#1f3a5f">최고 한도 900,000원</text>
+<text x="60" y="368" font-size="20" fill="#555555">예: 20일 미가입 = 15,000 + 10×6,000 = 75,000원</text>
+</svg>
