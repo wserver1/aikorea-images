@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#f4f7fb"/>
+<rect x="0" y="0" width="800" height="90" fill="#1f3a5f"/>
+<text x="40" y="57" font-size="30" fill="#ffffff" font-weight="bold">가입 서류와 보험료 결정 요소</text>
+<rect x="40" y="120" width="720" height="62" rx="8" fill="#ffffff" stroke="#c9d6e6"/>
+<text x="60" y="159" font-size="22" fill="#1f3a5f">서류: 외국인등록증 · 운전면허증 · 자동차등록증</text>
+<rect x="40" y="197" width="720" height="62" rx="8" fill="#ffffff" stroke="#c9d6e6"/>
+<text x="60" y="236" font-size="22" fill="#1f3a5f">결제: 본인 명의 카드·계좌 필요</text>
+<rect x="40" y="274" width="720" height="62" rx="8" fill="#ffffff" stroke="#c9d6e6"/>
+<text x="60" y="313" font-size="22" fill="#1f3a5f">요율: 연령·차종·주행거리·사고이력</text>
+<rect x="40" y="351" width="720" height="62" rx="8" fill="#ffffff" stroke="#c9d6e6"/>
+<text x="60" y="390" font-size="22" fill="#1f3a5f">할인: 자녀·블랙박스·안전운전 특약</text>
+</svg>
