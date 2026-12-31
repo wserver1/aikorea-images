@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#faf8f0" stroke="#d3c7b5" stroke-width="4"/>
+<rect x="30" y="30" width="740" height="390" fill="#fff" stroke="#e2d6c3" rx="10"/>
+<text x="400" y="75" font-family="sans-serif" font-size="22" font-weight="bold" fill="#8e44ad" text-anchor="middle">[소제목 3] 신청 절차 및 주의사항 체크포인트</text>
+<line x1="60" y1="95" x2="740" y2="95" stroke="#8e44ad" stroke-width="2"/>
+<text x="80" y="145" font-family="sans-serif" font-size="16" fill="#2c3e50">1단계: 고용24 가입 및 자격확인 (F-6 외국인등록증+가족관계증명서)</text>
+<text x="80" y="205" font-family="sans-serif" font-size="16" fill="#2c3e50">2단계: 카드 신청·심사 및 수령 -&gt; 고용24/훈련기관 두 곳 수강신청 필수</text>
+<text x="80" y="265" font-family="sans-serif" font-size="16" fill="#c0392b">주의점 1: 140시간 이상 과정은 사전 훈련진단·상담 필수</text>
+<text x="80" y="325" font-family="sans-serif" font-size="16" fill="#c0392b">주의점 2: 중도포기 시 패널티 (1회 20만, 2회 50만, 3회 100만원 차감)</text>
+<text x="400" y="390" font-family="sans-serif" font-size="14" fill="#7f8c8d" text-anchor="middle">종료 후 30일 이내 고용24 만족도 조사 미작성 시 장려금 미지급</text>
+</svg>
