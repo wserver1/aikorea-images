@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+  <rect width="800" height="450" fill="#fbf6ec" rx="16"/>
+  <rect x="30" y="30" width="740" height="390" fill="#fffdf8" stroke="#e2d4bc" stroke-width="2" rx="12"/>
+  <text x="60" y="88" font-size="28" font-weight="bold" fill="#4a3728">온라인·주민센터 신고 절차 한눈에 보기</text>
+  <line x1="60" y1="112" x2="740" y2="112" stroke="#d8c3a5" stroke-width="2"/>
+  <text x="60" y="175" font-size="22" fill="#5c4636">1. 온라인: 부동산거래관리시스템(rtms.molit.go.kr) 접속</text>
+  <text x="60" y="235" font-size="22" fill="#5c4636">2. 방문: 주택 소재지 관할 읍·면·동 주민센터 방문</text>
+  <text x="60" y="295" font-size="22" fill="#5c4636">3. 서류: 서명·날인된 임대차 계약서, 신분증(대리 시 위임장)</text>
+  <text x="60" y="355" font-size="22" fill="#8b5e3c">4. 비용: 무료 / 일방이 계약서 제출 시 공동 신고 인정</text>
+</svg>
