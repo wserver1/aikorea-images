@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+  <rect width="800" height="450" fill="#fbf6ec" rx="16"/>
+  <rect x="30" y="30" width="740" height="390" fill="#fffdf8" stroke="#e2d4bc" stroke-width="2" rx="12"/>
+  <text x="60" y="88" font-size="28" font-weight="bold" fill="#4a3728">2027.01.01 사랑이의 주택 임대차 신고제 일기</text>
+  <line x1="60" y1="112" x2="740" y2="112" stroke="#d8c3a5" stroke-width="2"/>
+  <text x="60" y="175" font-size="22" fill="#5c4636">• 대상: 보증금 6,000만 원 초과 또는 월세 30만 원 초과</text>
+  <text x="60" y="235" font-size="22" fill="#5c4636">• 기한: 잔금일이 아닌 계약 체결일로부터 30일 이내</text>
+  <text x="60" y="295" font-size="22" fill="#5c4636">• 과태료: 미신고·거짓신고 시 4만~100만 원 이하(최신 확인 필요)</text>
+  <text x="60" y="355" font-size="22" fill="#8b5e3c">• 팁: 신고 완료 시 확정일자 자동 부여로 보증금 보호</text>
+</svg>
