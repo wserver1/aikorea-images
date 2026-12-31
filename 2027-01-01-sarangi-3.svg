@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+  <rect width="800" height="450" fill="#fbf6ec" rx="16"/>
+  <rect x="30" y="30" width="740" height="390" fill="#fffdf8" stroke="#e2d4bc" stroke-width="2" rx="12"/>
+  <text x="60" y="88" font-size="28" font-weight="bold" fill="#4a3728">외국인 임차인 주의점 &amp; 자주 하는 실수</text>
+  <line x1="60" y1="112" x2="740" y2="112" stroke="#d8c3a5" stroke-width="2"/>
+  <text x="60" y="175" font-size="22" fill="#5c4636">• 외국인도 동일 기준 적용(외국인등록증·여권 지참 방문 권장)</text>
+  <text x="60" y="235" font-size="22" fill="#5c4636">• 실수 1: 잔금일·이사일 기준으로 30일 기한을 계산함</text>
+  <text x="60" y="295" font-size="22" fill="#5c4636">• 실수 2: 전입신고·체류지 변경신고와 동일 절차로 오해함</text>
+  <text x="60" y="355" font-size="22" fill="#8b5e3c">• 실수 3: 월세만 30만 원 초과하는 반전세 계약 신고 누락</text>
+</svg>
