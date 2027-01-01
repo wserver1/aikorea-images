@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#fff2e5"/>
+<path d="M0 200 Q200 120 400 210 T800 190 V450 H0Z" fill="#b6d5df" opacity=".45"/>
+<g fill="#d9a38b" opacity=".7"><path d="M90 190 L170 120 250 190Z"/><rect x="100" y="190" width="140" height="75"/><path d="M310 190 L390 120 470 190Z"/><rect x="320" y="190" width="140" height="75"/><path d="M530 190 L610 120 690 190Z"/><rect x="540" y="190" width="140" height="75"/></g>
+<path d="M170 300 H610" stroke="#809e9b" stroke-width="4"/>
+<g fill="#719b99"><circle cx="170" cy="300" r="10"/><circle cx="390" cy="300" r="10"/><circle cx="610" cy="300" r="10"/></g>
+<g fill="#66554c" text-anchor="middle"><text x="400" y="65" font-size="33">중앙시장의 겨울 별미</text><text x="170" y="345" font-size="23">충무김밥</text><text x="390" y="345" font-size="23">물메기탕</text><text x="610" y="345" font-size="23">통영꿀빵</text><text x="400" y="410" font-size="22">먹거리 예산 19,000원</text></g>
+</svg>
