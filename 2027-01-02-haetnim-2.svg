@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#eef4fb"/>
+<text x="40" y="50" font-size="27" fill="#1d4e89" font-weight="bold">학력 배점과 합격선 (점)</text>
+<line x1="200" y1="80" x2="200" y2="330" stroke="#7a9cc6"/>
+<g font-size="20" fill="#1d3557">
+<text x="40" y="118">국내 전문학사</text>
+<rect x="200" y="95" width="170" height="36" fill="#a9c9ee"/>
+<text x="380" y="120">10</text>
+<text x="40" y="178">학사</text>
+<rect x="200" y="155" width="255" height="36" fill="#6fa3dc"/>
+<text x="465" y="180">15</text>
+<text x="40" y="238">석사</text>
+<rect x="200" y="215" width="340" height="36" fill="#3d7cc4"/>
+<text x="550" y="240">20</text>
+<text x="40" y="298">박사</text>
+<rect x="200" y="275" width="510" height="36" fill="#1d4e89"/>
+<text x="720" y="300">30</text>
+<text x="40" y="370">합격선: 기본항목 20점 이상 + 총점 60점 이상</text>
+<text x="40" y="410" fill="#1d4e89">예시: 27세 15 + 학사 15 + TOPIK 4급 15 = 45점</text>
+</g>
+</svg>
