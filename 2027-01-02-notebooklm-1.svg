@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#FFFDE7"/>
+<path d="M0 65h800M0 130h800M0 195h800M0 260h800M0 325h800M0 390h800" stroke="#E0E0E0"/>
+<line x1="60" y1="0" x2="60" y2="450" stroke="#FF8A80" stroke-width="2"/>
+<circle cx="30" cy="65" r="5" fill="#78909C"/><circle cx="30" cy="225" r="5" fill="#78909C"/><circle cx="30" cy="390" r="5" fill="#78909C"/>
+<style>text{font-size:15px;fill:#37474F}.t{font-size:19px;font-weight:bold;fill:#1A237E}</style>
+<text x="80" y="45" class="t">[노트 1] 외국인 응시자격 및 학력인정 기준</text>
+<text x="80" y="110">• 자격: 외국인등록증/거소증 소지자 (한국인과 동일)</text>
+<text x="80" y="175">• 학력: 외국/국내 9년 이상 이수자 (고졸 검정고시)</text>
+<text x="80" y="240">• 서류: 전학년 재학·졸업증명서 + 한글 번역공증서</text>
+<text x="80" y="305">• 공증: 교육부 미인정 학교는 아포스티유/영사확인 필수</text>
+<text x="80" y="370" fill="#C62828">• 주의: 고교 자퇴 후 6개월 미경과 시 응시 불가</text>
+</svg>
