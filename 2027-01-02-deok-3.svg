@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#101010"/>
+<text x="400" y="60" font-size="28" fill="#ff8c1a" text-anchor="middle" font-weight="bold">ROUTE MAP</text>
+<g font-size="19" fill="#ffffff" text-anchor="middle">
+<rect x="40" y="130" width="150" height="80" fill="#1e1e1e" stroke="#ff8c1a"/>
+<text x="115" y="165">고용센터</text>
+<text x="115" y="192">신청</text>
+<text x="210" y="178" fill="#ff8c1a">▶</text>
+<rect x="235" y="130" width="150" height="80" fill="#1e1e1e" stroke="#ff8c1a"/>
+<text x="310" y="165">알선</text>
+<text x="310" y="192">구직활동</text>
+<text x="405" y="178" fill="#ff8c1a">▶</text>
+<rect x="430" y="130" width="150" height="80" fill="#1e1e1e" stroke="#ff8c1a"/>
+<text x="505" y="165">새 근로계약</text>
+<text x="505" y="192">체결</text>
+<text x="600" y="178" fill="#ff8c1a">▶</text>
+<rect x="625" y="130" width="140" height="80" fill="#1e1e1e" stroke="#ff8c1a"/>
+<text x="695" y="165">출입국</text>
+<text x="695" y="192">근무처 변경</text>
+</g>
+<rect x="40" y="280" width="720" height="100" fill="#262626" stroke="#ff8c1a"/>
+<g font-size="19" fill="#ffb366">
+<text x="70" y="320">준비 아이템: 여권 · 외국인등록증 · 신청서</text>
+<text x="70" y="355">3개월 내 계약 실패 시 출국 대상입니다</text>
+</g>
+</svg>
