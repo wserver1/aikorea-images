@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#e8f0f5"/>
+<circle cx="640" cy="100" r="65" fill="#f3c7ab" opacity=".6"/>
+<path d="M0 340 Q170 195 320 330 Q500 70 700 290 L800 220 V450 H0Z" fill="#9ebdb0" opacity=".7"/>
+<path d="M110 320 L620 130" stroke="#64858d" stroke-width="4"/>
+<rect x="345" y="212" width="65" height="42" rx="9" fill="#dba18b"/>
+<g fill="#bd8878"><circle cx="110" cy="320" r="10"/><circle cx="620" cy="130" r="10"/></g>
+<g fill="#435761" text-anchor="middle"><text x="400" y="60" font-size="32">미륵산과 한려수도</text><text x="150" y="360" font-size="21">141·181번 버스</text><text x="390" y="190" font-size="22">왕복 17,000원</text><text x="620" y="115" font-size="20">정상 도보 약 15분</text><text x="400" y="420" font-size="21">강풍·결빙·운행시간 확인</text></g>
+</svg>
