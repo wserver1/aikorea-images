@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#eef4fb"/>
+<rect width="800" height="80" fill="#1d4e89"/>
+<text x="40" y="50" font-size="28" fill="#fff" font-weight="bold">D-10 구직비자 점수제 핵심 요약</text>
+<g font-size="21" fill="#1d3557">
+<rect x="40" y="105" width="720" height="70" fill="#fff" stroke="#9fc0e6"/>
+<text x="60" y="148">합격선: 190점 중 60점 (기본항목 20점 이상)</text>
+<rect x="40" y="185" width="720" height="70" fill="#dbe9f8" stroke="#9fc0e6"/>
+<text x="60" y="228">체류 상한: 2년에서 3년으로 확대 (2025.10.29)</text>
+<rect x="40" y="265" width="720" height="70" fill="#fff" stroke="#9fc0e6"/>
+<text x="60" y="308">수수료: 자격변경 10만원 · 연장 6만원</text>
+<rect x="40" y="345" width="720" height="70" fill="#dbe9f8" stroke="#9fc0e6"/>
+<text x="60" y="388">D-2 졸업 후 최초 변경은 점수제 미적용</text>
+</g>
+</svg>
