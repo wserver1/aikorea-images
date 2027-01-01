@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#eef3ef"/>
+<circle cx="660" cy="100" r="55" fill="#f5cdb0" opacity=".7"/>
+<path d="M0 280 Q160 210 320 300 T800 250 V450 H0Z" fill="#9fc9d5" opacity=".6"/>
+<path d="M0 230 Q120 100 240 230 T520 230 T800 220 V310 H0Z" fill="#afc8aa" opacity=".5"/>
+<path d="M120 165 Q270 120 390 250 T660 180" fill="none" stroke="#658f99" stroke-width="4" stroke-dasharray="8 7"/>
+<g fill="#d79788"><circle cx="120" cy="165" r="12"/><circle cx="390" cy="250" r="12"/><circle cx="660" cy="180" r="12"/></g>
+<g fill="#405965" text-anchor="middle"><text x="400" y="60" font-size="34">겨울 통영 하루</text><text x="120" y="135" font-size="22">10시 동피랑</text><text x="390" y="290" font-size="22">중앙시장</text><text x="660" y="150" font-size="22">미륵산</text><text x="400" y="405" font-size="24">예상 비용 42,600원</text></g>
+</svg>
