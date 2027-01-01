@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#eef4fb"/>
+<text x="40" y="50" font-size="27" fill="#1d4e89" font-weight="bold">구직활동 신고와 시간제취업 제한</text>
+<rect x="40" y="75" width="720" height="50" fill="#1d4e89"/>
+<g font-size="20" fill="#fff"><text x="60" y="107">구분</text><text x="300" y="107">확인된 기준</text></g>
+<g font-size="19" fill="#1d3557">
+<rect x="40" y="125" width="720" height="60" fill="#fff" stroke="#9fc0e6"/>
+<text x="60" y="162">인턴 기간</text><text x="300" y="162">단일 기업 최대 1년</text>
+<rect x="40" y="185" width="720" height="60" fill="#dbe9f8" stroke="#9fc0e6"/>
+<text x="60" y="222">인턴 신고</text><text x="300" y="222">시작 후 15일 이내</text>
+<rect x="40" y="245" width="720" height="60" fill="#fff" stroke="#9fc0e6"/>
+<text x="60" y="282">연장 심사</text><text x="300" y="282">구직활동 증빙 + 60점 이상</text>
+<rect x="40" y="305" width="720" height="60" fill="#dbe9f8" stroke="#9fc0e6"/>
+<text x="60" y="342">시간제취업</text><text x="300" y="342">사전 허가 필수, 허용 범위 공식 확인 필요</text>
+<text x="40" y="410" fill="#1d4e89">문의: 외국인종합안내센터 1345</text>
+</g>
+</svg>
