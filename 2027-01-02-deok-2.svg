@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#101010"/>
+<text x="400" y="60" font-size="28" fill="#ff8c1a" text-anchor="middle" font-weight="bold">STAGE CLEAR 조건</text>
+<g font-size="20" fill="#ffffff">
+<text x="80" y="130">[1] 계약 해지·만료 후 갱신 거절</text>
+<text x="80" y="185">[2] 휴·폐업, 고용허가 취소, 근로조건 위반</text>
+<text x="80" y="240">[3] 임금체불 등 사용자 귀책 사유</text>
+<text x="80" y="295">[4] 상해·질병으로 해당 사업장 근무 불가</text>
+<text x="80" y="350">[5] 그 밖에 고용노동부령으로 정한 사유</text>
+</g>
+<rect x="80" y="385" width="640" height="35" fill="#1e1e1e" stroke="#ff8c1a"/>
+<text x="400" y="409" font-size="18" fill="#ffb366" text-anchor="middle">사용자 귀책 사유는 횟수에 포함되지 않습니다</text>
+</svg>
