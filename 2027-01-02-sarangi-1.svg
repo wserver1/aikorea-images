@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+  <rect width="800" height="450" fill="#fdf2f4" rx="16"/>
+  <rect x="30" y="30" width="740" height="390" fill="#fffaf5" stroke="#ecc6cd" stroke-width="2" rx="12"/>
+  <text x="60" y="88" font-size="28" font-weight="bold" fill="#5e3a42">전세사기 피해자 인정 요건 &amp; 2027 기한</text>
+  <line x1="60" y1="112" x2="740" y2="112" stroke="#e5b8c0" stroke-width="2"/>
+  <text x="60" y="175" font-size="22" fill="#6b4b52">1. 대항력: 주택 인도 + 전입신고 + 확정일자 구비</text>
+  <text x="60" y="235" font-size="22" fill="#6b4b52">2. 보증금: 5억 원 이하(위원회 의결 시 +2억 상향)</text>
+  <text x="60" y="295" font-size="22" fill="#6b4b52">3. 신청 기한: 2027년 5월 31일까지(2년 연장 확정)</text>
+  <text x="60" y="355" font-size="22" fill="#a65b69">4. 심의 기간: 지자체 30일 → 위원회 30일(+15일)</text>
+</svg>
