@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#FFFDE7"/>
+<path d="M0 65h800M0 130h800M0 195h800M0 260h800M0 325h800M0 390h800" stroke="#E0E0E0"/>
+<line x1="60" y1="0" x2="60" y2="450" stroke="#FF8A80" stroke-width="2"/>
+<circle cx="30" cy="65" r="5" fill="#78909C"/><circle cx="30" cy="225" r="5" fill="#78909C"/><circle cx="30" cy="390" r="5" fill="#78909C"/>
+<style>text{font-size:15px;fill:#37474F}.t{font-size:19px;font-weight:bold;fill:#1A237E}</style>
+<text x="80" y="45" class="t">[노트 2] 시험 과목·합격기준·응시수수료</text>
+<text x="80" y="110">• 초졸(6과목): 필수4+선택2 / 과목당 20문항</text>
+<text x="80" y="175">• 중졸(6과목): 필수5+선택1 / 과목당 25문항(수학 20)</text>
+<text x="80" y="240">• 고졸(7과목): 필수6+선택1 / 과목당 25문항(수학 20)</text>
+<text x="80" y="305">• 합격 기준: 평균 60점 이상 (결시 과목시 불합격)</text>
+<text x="80" y="370">• 응시 수수료: 20,000원 (교육청별 무료 여부 확인 필요)</text>
+</svg>
