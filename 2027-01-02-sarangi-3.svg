@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+  <rect width="800" height="450" fill="#fdf2f4" rx="16"/>
+  <rect x="30" y="30" width="740" height="390" fill="#fffaf5" stroke="#ecc6cd" stroke-width="2" rx="12"/>
+  <text x="60" y="88" font-size="28" font-weight="bold" fill="#5e3a42">신청 절차·필수 서류 &amp; 자주 하는 실수</text>
+  <line x1="60" y1="112" x2="740" y2="112" stroke="#e5b8c0" stroke-width="2"/>
+  <text x="60" y="175" font-size="22" fill="#6b4b52">• 창구: jeonse.kgeop.go.kr 또는 시·도 접수처</text>
+  <text x="60" y="235" font-size="22" fill="#6b4b52">• 서류: 신청서, 계약서 사본, 동의서, 신분증(등초본)</text>
+  <text x="60" y="295" font-size="22" fill="#6b4b52">• 주의 1: 결정문 받은 뒤 개별 지원 직접 신청 필수</text>
+  <text x="60" y="355" font-size="22" fill="#a65b69">• 주의 2: 이의신청은 결과 송달일로부터 30일 이내</text>
+</svg>
