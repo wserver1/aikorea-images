@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#101010"/>
+<rect x="40" y="35" width="720" height="60" fill="#1e1e1e" stroke="#ff8c1a"/>
+<text x="400" y="75" font-size="28" fill="#ff8c1a" text-anchor="middle" font-weight="bold">QUEST: 사업장 변경</text>
+<g font-size="21" fill="#ffffff">
+<text x="90" y="150">◆ 신청 기한: 근로계약 종료 후 1개월 이내</text>
+<text x="90" y="210">◆ 구직 기한: 신청 후 3개월 이내</text>
+<text x="90" y="270">◆ 변경 횟수: 3년 내 3회 · 재고용 2년 내 2회</text>
+<text x="90" y="330">◆ 수수료: 무료</text>
+</g>
+<rect x="40" y="380" width="720" height="30" fill="#262626" stroke="#ff8c1a"/>
+<text x="400" y="402" font-size="18" fill="#ffb366" text-anchor="middle">기한을 놓치면 출국 대상! 타이머를 확인하세요</text>
+</svg>
